@@ -1,0 +1,366 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    font-family: 'Poppins', sans-serif;
+  }
+
+  h1,
+  h2 {
+    font-family: 'Times New Roman', Times, serif;
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+/* Subtle, handcrafted hover & motion utilities */
+@keyframes dashFlow {
+  to {
+    stroke-dashoffset: -16;
+  }
+}
+
+.animate-dash-flow {
+  animation: dashFlow 1.4s linear infinite;
+}
+
+@keyframes sceneEnter {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes msgPop {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-scene-enter {
+  animation: sceneEnter 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-msg-pop {
+  animation: msgPop 360ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes clickRipple {
+  0% {
+    transform: translate(-50%, -50%) scale(0.4);
+    opacity: 0.9;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(2.2);
+    opacity: 0;
+  }
+}
+
+.animate-click-ripple {
+  animation: clickRipple 500ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes cameraZoom {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.03);
+  }
+}
+
+.animate-camera-zoom {
+  animation: cameraZoom 3.2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes aiFloat {
+  0%, 100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  50% {
+    transform: translate(18px, -14px) scale(1.05);
+  }
+}
+
+.animate-ai-float {
+  animation: aiFloat 11s ease-in-out infinite;
+}
+
+.animate-ai-float-slow {
+  animation: aiFloat 15s ease-in-out infinite reverse;
+}
+
+@keyframes tickerLeftToRight {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-ticker-ltr {
+  display: flex;
+  width: max-content;
+  animation: tickerLeftToRight 28s linear infinite;
+}
+
+.animate-ticker-ltr:hover {
+  animation-play-state: paused;
+}
+
+@keyframes robotGif {
+  0%, 100% {
+    transform: translateY(0px) rotate(-1.5deg) scale(1);
+  }
+  50% {
+    transform: translateY(-10px) rotate(1.5deg) scale(1.03);
+  }
+}
+
+.animate-robot-gif {
+  animation: robotGif 3.2s ease-in-out infinite;
+}
+
+@keyframes gifFloat {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-4px) rotate(1.5deg);
+  }
+}
+
+@keyframes gifRing {
+  0%, 100% {
+    transform: rotate(0deg) scale(1);
+  }
+  15% {
+    transform: rotate(-8deg) scale(1.04);
+  }
+  30% {
+    transform: rotate(8deg) scale(1.04);
+  }
+  45% {
+    transform: rotate(-5deg) scale(1.02);
+  }
+  60% {
+    transform: rotate(0deg) scale(1);
+  }
+}
+
+@keyframes gifDotBounce {
+  0%, 80%, 100% {
+    transform: translateY(0px);
+    opacity: 0.65;
+  }
+  40% {
+    transform: translateY(-2.5px);
+    opacity: 1;
+  }
+}
+
+@keyframes gifBlink {
+  0%, 44%, 48%, 100% {
+    transform: scaleY(1);
+  }
+  46% {
+    transform: scaleY(0.12);
+  }
+}
+
+@keyframes gifBarGrow {
+  0%, 100% {
+    transform: scaleY(1);
+  }
+  50% {
+    transform: scaleY(0.68);
+  }
+}
+
+@keyframes gifDartStrike {
+  0%, 100% {
+    transform: translate(0px, 0px);
+  }
+  50% {
+    transform: translate(-2.5px, 2.5px);
+  }
+}
+
+@keyframes gifPulseGlow {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.92;
+  }
+  50% {
+    transform: scale(1.08);
+    opacity: 1;
+  }
+}
+
+@keyframes aiHeadDrift {
+  0%, 100% {
+    transform: translateY(0px) translateX(0px) scale(1);
+  }
+  50% {
+    transform: translateY(-8px) translateX(-4px) scale(1.02);
+  }
+}
+
+@keyframes aiGlobeSpin {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg) scale(1);
+  }
+  50% {
+    transform: translateY(-7px) rotate(6deg) scale(1.03);
+  }
+}
+
+.animate-gif-float {
+  animation: gifFloat 2.8s ease-in-out infinite;
+}
+
+.animate-gif-ring {
+  transform-origin: center;
+  animation: gifRing 2.2s ease-in-out infinite;
+}
+
+.animate-gif-spin {
+  transform-origin: 25.5px 25.5px;
+  animation: spin 7s linear infinite;
+}
+
+.animate-orbit-cw {
+  animation: spin 16s linear infinite;
+}
+
+.animate-orbit-ccw {
+  animation: spin 16s linear infinite reverse;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-gif-dot-1 {
+  animation: gifDotBounce 1.4s ease-in-out infinite 0s;
+}
+.animate-gif-dot-2 {
+  animation: gifDotBounce 1.4s ease-in-out infinite 0.18s;
+}
+.animate-gif-dot-3 {
+  animation: gifDotBounce 1.4s ease-in-out infinite 0.36s;
+}
+
+.animate-gif-blink {
+  transform-origin: center 26px;
+  animation: gifBlink 3.6s ease-in-out infinite;
+}
+
+.animate-gif-bar-1 {
+  transform-origin: bottom;
+  animation: gifBarGrow 1.8s ease-in-out infinite 0s;
+}
+.animate-gif-bar-2 {
+  transform-origin: bottom;
+  animation: gifBarGrow 1.8s ease-in-out infinite 0.2s;
+}
+.animate-gif-bar-3 {
+  transform-origin: bottom;
+  animation: gifBarGrow 1.8s ease-in-out infinite 0.4s;
+}
+.animate-gif-bar-4 {
+  transform-origin: bottom;
+  animation: gifBarGrow 1.8s ease-in-out infinite 0.6s;
+}
+
+.animate-gif-dart {
+  animation: gifDartStrike 1.8s ease-in-out infinite;
+}
+
+.animate-gif-pulse {
+  transform-origin: center;
+  animation: gifPulseGlow 2.1s ease-in-out infinite;
+}
+
+.animate-ai-head-drift {
+  animation: aiHeadDrift 6s ease-in-out infinite;
+}
+
+.animate-ai-globe-spin {
+  animation: aiGlobeSpin 8s ease-in-out infinite;
+}
+
+.hover-card-light {
+  transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 220ms ease,
+    box-shadow 260ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hover-card-light:hover {
+  transform: translateY(-2px);
+  border-color: #b8b3a6;
+  box-shadow: 0 12px 28px -12px rgba(20, 21, 18, 0.12);
+}
+
+.hover-card-dark {
+  transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 220ms ease,
+    box-shadow 260ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hover-card-dark:hover {
+  transform: translateY(-2px);
+  border-color: rgba(184, 67, 28, 0.55);
+  box-shadow: 0 14px 30px -12px rgba(0, 0, 0, 0.45);
+}
+
+.hover-pill {
+  transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 200ms ease,
+    border-color 200ms ease,
+    color 200ms ease;
+}
+
+.hover-pill:hover {
+  transform: translateY(-1px);
+}
+
+.hover-pill:active {
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-dash-flow {
+    animation: none;
+  }
+  .hover-card-light,
+  .hover-card-dark,
+  .hover-pill {
+    transition: none;
+  }
+}
