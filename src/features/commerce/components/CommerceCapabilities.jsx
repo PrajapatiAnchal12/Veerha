@@ -42,82 +42,82 @@ function StepIllustration({ idx, isActive }) {
     // 01: Instant Answer — cute headphones robot head + blinking eyes + sparkle rays
     return (
       <svg viewBox="0 0 64 56" className={`w-14 h-12 ${floatCls}`} fill="none" aria-hidden="true">
-        <path d="M51 11L55 7M54 16H59M47 8V4" stroke="#F4A900" strokeWidth="2.2" strokeLinecap="round" />
-        <line x1="32" y1="8" x2="32" y2="14" stroke="#0A0A0A" strokeWidth="2.4" strokeLinecap="round" />
-        <circle cx="32" cy="7" r="2.8" fill="#F4A900" stroke="#0A0A0A" strokeWidth="1.6" />
-        <rect x="12" y="21" width="5" height="14" rx="2.5" fill="#F4A900" stroke="#0A0A0A" strokeWidth="1.8" />
-        <rect x="47" y="21" width="5" height="14" rx="2.5" fill="#F4A900" stroke="#0A0A0A" strokeWidth="1.8" />
-        <rect x="17" y="14" width="30" height="27" rx="8" fill="#FFFFFF" stroke="#0A0A0A" strokeWidth="2.4" />
+        <path d="M51 11L55 7M54 16H59M47 8V4" stroke="#4B2A92" strokeWidth="2.2" strokeLinecap="round" />
+        <line x1="32" y1="8" x2="32" y2="14" stroke="#211A31" strokeWidth="2.4" strokeLinecap="round" />
+        <circle cx="32" cy="7" r="2.8" fill="#4B2A92" stroke="#211A31" strokeWidth="1.6" />
+        <rect x="12" y="21" width="5" height="14" rx="2.5" fill="#4B2A92" stroke="#211A31" strokeWidth="1.8" />
+        <rect x="47" y="21" width="5" height="14" rx="2.5" fill="#4B2A92" stroke="#211A31" strokeWidth="1.8" />
+        <rect x="17" y="14" width="30" height="27" rx="8" fill="#FFFFFF" stroke="#211A31" strokeWidth="2.4" />
         <g className="animate-gif-blink">
-          <circle cx="26" cy="26" r="2.6" fill="#0A0A0A" />
-          <circle cx="38" cy="26" r="2.6" fill="#0A0A0A" />
+          <circle cx="26" cy="26" r="2.6" fill="#211A31" />
+          <circle cx="38" cy="26" r="2.6" fill="#211A31" />
         </g>
-        <path d="M27 33C29 35.5 35 35.5 37 33" stroke="#0A0A0A" strokeWidth="2.1" strokeLinecap="round" />
+        <path d="M27 33C29 35.5 35 35.5 37 33" stroke="#211A31" strokeWidth="2.1" strokeLinecap="round" />
       </svg>
     );
   }
   if (idx === 1) {
-    // 02: Products Shared — shopping bag + amber plus badge
+    // 02: Products Shared — shopping bag + deep purple plus badge
     return (
       <svg viewBox="0 0 64 56" className={`w-14 h-12 ${floatCls}`} fill="none" aria-hidden="true">
-        <path d="M23 19V15C23 10.6 26.6 7 31 7C35.4 7 39 10.6 39 15V19" stroke="#0A0A0A" strokeWidth="2.3" strokeLinecap="round" />
-        <rect x="16" y="18" width="30" height="28" rx="4" fill="#FFFFFF" stroke="#0A0A0A" strokeWidth="2.3" />
-        <circle cx="44" cy="39" r="9" fill="#F4A900" stroke="#FFFFFF" strokeWidth="2" />
+        <path d="M23 19V15C23 10.6 26.6 7 31 7C35.4 7 39 10.6 39 15V19" stroke="#211A31" strokeWidth="2.3" strokeLinecap="round" />
+        <rect x="16" y="18" width="30" height="28" rx="4" fill="#FFFFFF" stroke="#211A31" strokeWidth="2.3" />
+        <circle cx="44" cy="39" r="9" fill="#32136F" stroke="#FFFFFF" strokeWidth="2" />
         <path d="M44 35V43M40 39H48" stroke="#FFFFFF" strokeWidth="2.2" strokeLinecap="round" />
       </svg>
     );
   }
   if (idx === 2) {
-    // 03: Order in Chat — cart + amber check badge
+    // 03: Order in Chat — cart + deep purple check badge
     return (
       <svg viewBox="0 0 64 56" className={`w-14 h-12 ${floatCls}`} fill="none" aria-hidden="true">
-        <path d="M10 13H17L22 35H46L50 19H19" stroke="#0A0A0A" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round" />
-        <circle cx="24" cy="43" r="3" fill="#0A0A0A" />
-        <circle cx="43" cy="43" r="3" fill="#0A0A0A" />
-        <circle cx="46" cy="18" r="8.5" fill="#F4A900" stroke="#FFFFFF" strokeWidth="2" className={isActive ? 'animate-pulse' : ''} />
+        <path d="M10 13H17L22 35H46L50 19H19" stroke="#211A31" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round" />
+        <circle cx="24" cy="43" r="3" fill="#211A31" />
+        <circle cx="43" cy="43" r="3" fill="#211A31" />
+        <circle cx="46" cy="18" r="8.5" fill="#32136F" stroke="#FFFFFF" strokeWidth="2" className={isActive ? 'animate-pulse' : ''} />
         <path d="M42.5 18.2L44.8 20.5L49.5 15.8" stroke="#FFFFFF" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
       </svg>
     );
   }
   if (idx === 3) {
-    // 04: Cart Recovery — WhatsApp bubble + circular refresh amber cart
+    // 04: Cart Recovery — WhatsApp bubble + circular refresh purple cart
     return (
       <svg viewBox="0 0 64 56" className={`w-14 h-12 ${floatCls}`} fill="none" aria-hidden="true">
         <circle cx="23" cy="21" r="11" fill="#FFFFFF" stroke="#22C55E" strokeWidth="2.3" />
         <path d="M18 30L15 35L21 32" fill="#FFFFFF" stroke="#22C55E" strokeWidth="2.1" strokeLinejoin="round" />
         <path d="M19.5 17.5C19.5 21.5 22.8 24.8 26.8 24.8" stroke="#22C55E" strokeWidth="2.3" strokeLinecap="round" />
-        <circle cx="41" cy="34" r="12" fill="#FFFFFF" stroke="#0A0A0A" strokeWidth="1.9" strokeDasharray="3 2" />
-        <path d="M35 30H46L44.5 37H36.5L35 30Z" fill="#F4A900" stroke="#0A0A0A" strokeWidth="1.6" strokeLinejoin="round" />
-        <circle cx="38" cy="41" r="1.5" fill="#0A0A0A" />
-        <circle cx="43.5" cy="41" r="1.5" fill="#0A0A0A" />
+        <circle cx="41" cy="34" r="12" fill="#FFFFFF" stroke="#211A31" strokeWidth="1.9" strokeDasharray="3 2" />
+        <path d="M35 30H46L44.5 37H36.5L35 30Z" fill="#4B2A92" stroke="#211A31" strokeWidth="1.6" strokeLinejoin="round" />
+        <circle cx="38" cy="41" r="1.5" fill="#211A31" />
+        <circle cx="43.5" cy="41" r="1.5" fill="#211A31" />
       </svg>
     );
   }
   if (idx === 4) {
-    // 05: Order Updates — delivery truck with warm amber location pin
+    // 05: Order Updates — delivery truck with deep purple location pin
     return (
       <svg viewBox="0 0 64 56" className={`w-14 h-12 ${floatCls}`} fill="none" aria-hidden="true">
-        <rect x="8" y="16" width="29" height="22" rx="3" fill="#FFFFFF" stroke="#0A0A0A" strokeWidth="2.3" />
-        <path d="M37 22H47L53 29V38H37V22Z" fill="#FFFFFF" stroke="#0A0A0A" strokeWidth="2.3" strokeLinejoin="round" />
-        <circle cx="19" cy="41" r="4" fill="#FFFFFF" stroke="#0A0A0A" strokeWidth="2.3" />
-        <circle cx="45" cy="41" r="4" fill="#FFFFFF" stroke="#0A0A0A" strokeWidth="2.3" />
+        <rect x="8" y="16" width="29" height="22" rx="3" fill="#FFFFFF" stroke="#211A31" strokeWidth="2.3" />
+        <path d="M37 22H47L53 29V38H37V22Z" fill="#FFFFFF" stroke="#211A31" strokeWidth="2.3" strokeLinejoin="round" />
+        <circle cx="19" cy="41" r="4" fill="#FFFFFF" stroke="#211A31" strokeWidth="2.3" />
+        <circle cx="45" cy="41" r="4" fill="#FFFFFF" stroke="#211A31" strokeWidth="2.3" />
         <path
           d="M22.5 19C19.5 19 17 21.4 17 24.4C17 28.4 22.5 34 22.5 34C22.5 34 28 28.4 28 24.4C28 21.4 25.5 19 22.5 19Z"
-          fill="#F4A900"
+          fill="#32136F"
         />
         <circle cx="22.5" cy="24.2" r="2" fill="#FFFFFF" />
       </svg>
     );
   }
-  // 06: Repeat Order — circular arrows around warm amber shopping bag
+  // 06: Repeat Order — circular arrows around deep purple shopping bag
   return (
     <svg viewBox="0 0 64 56" className={`w-14 h-12 ${floatCls}`} fill="none" aria-hidden="true">
-      <path d="M16 25C17.5 16.5 24.8 10 33.5 10C39.2 10 44.3 12.7 47.5 17" stroke="#0A0A0A" strokeWidth="2.3" strokeLinecap="round" />
-      <path d="M43.5 17.5H48.5V12.5" stroke="#0A0A0A" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M48 31C46.5 39.5 39.2 46 30.5 46C24.8 46 19.7 43.3 16.5 39" stroke="#0A0A0A" strokeWidth="2.3" strokeLinecap="round" />
-      <path d="M20.5 38.5H15.5V43.5" stroke="#0A0A0A" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round" />
-      <rect x="25" y="23" width="14" height="13" rx="2.5" fill="#F4A900" />
-      <path d="M28.5 23V21C28.5 19.1 30.1 17.5 32 17.5C33.9 17.5 35.5 19.1 35.5 21V23" stroke="#0A0A0A" strokeWidth="2" strokeLinecap="round" />
+      <path d="M16 25C17.5 16.5 24.8 10 33.5 10C39.2 10 44.3 12.7 47.5 17" stroke="#211A31" strokeWidth="2.3" strokeLinecap="round" />
+      <path d="M43.5 17.5H48.5V12.5" stroke="#211A31" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M48 31C46.5 39.5 39.2 46 30.5 46C24.8 46 19.7 43.3 16.5 39" stroke="#211A31" strokeWidth="2.3" strokeLinecap="round" />
+      <path d="M20.5 38.5H15.5V43.5" stroke="#211A31" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round" />
+      <rect x="25" y="23" width="14" height="13" rx="2.5" fill="#32136F" />
+      <path d="M28.5 23V21C28.5 19.1 30.1 17.5 32 17.5C33.9 17.5 35.5 19.1 35.5 21V23" stroke="#211A31" strokeWidth="2" strokeLinecap="round" />
     </svg>
   );
 }
@@ -143,13 +143,13 @@ function ChannelBrandIcon({ name }) {
   }
   if (name === 'Meta ads') {
     return (
-      <span className="w-8 h-8 rounded-lg bg-[#FDF4DC] border border-[#F2C879] text-[#D99500] flex items-center justify-center shrink-0 font-bold text-base">
+      <span className="w-8 h-8 rounded-lg bg-[#EEEAFF] border border-[#DDD6F8] text-[#4B2A92] flex items-center justify-center shrink-0 font-bold text-base">
         ∞
       </span>
     );
   }
   return (
-    <span className="w-8 h-8 rounded-lg bg-[#F4A900] text-white flex items-center justify-center shrink-0 shadow-sm">
+    <span className="w-8 h-8 rounded-lg bg-[#32136F] text-white flex items-center justify-center shrink-0 shadow-sm">
       <Store className="w-4 h-4" />
     </span>
   );
@@ -188,28 +188,28 @@ export default function CommerceCapabilities() {
       {/* 6-Card Storefront Capabilities */}
       <section
         ref={cardsSectionRef}
-        className="relative w-full overflow-hidden bg-gradient-to-b from-[#FAF8F2] via-[#FDFBF6] to-[#F7F1E1] border-y border-[#E6E2D8] py-14 sm:py-16"
+        className="relative w-full overflow-hidden bg-gradient-to-b from-[#FFFDFB] via-[#FFFFFF] to-[#F6F3FF] border-y border-[#EEEAFF] py-14 sm:py-16"
       >
         <div className="max-w-6xl mx-auto px-6 flex flex-col gap-9">
           {/* Top Split Header matching reference layout */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
             <div className="lg:col-span-7 flex flex-col items-start text-left">
               <div className="inline-flex items-center gap-3">
-                <span className="w-8 sm:w-12 h-px bg-[#D99500]/70" aria-hidden="true" />
-                <span className="font-body text-[10.5px] sm:text-[11px] font-bold tracking-[0.14em] uppercase text-[#0A0A0A]">
+                <span className="w-8 sm:w-12 h-px bg-[#4B2A92]/60" aria-hidden="true" />
+                <span className="font-body text-[10.5px] sm:text-[11px] font-bold tracking-[0.14em] uppercase text-[#211A31]">
                   FROM FIRST CLICK TO REPEAT PURCHASE
                 </span>
-                <span className="w-8 sm:w-12 h-px bg-[#D99500]/70" aria-hidden="true" />
+                <span className="w-8 sm:w-12 h-px bg-[#4B2A92]/60" aria-hidden="true" />
               </div>
 
-              <h2 className="mt-3.5 font-serif text-3xl sm:text-[40px] lg:text-[44px] font-bold leading-[1.12] tracking-tight text-[#0A0A0A]">
+              <h2 className="mt-3.5 font-serif text-3xl sm:text-[40px] lg:text-[44px] font-bold leading-[1.12] tracking-tight text-[#211A31]">
                 Your VEERHA storefront is online.
                 <br />
-                <span className="relative inline-block text-[#D99500]">
+                <span className="relative inline-block text-[#32136F]">
                   Your sales follow-up should be too.
                   <svg
                     viewBox="0 0 360 14"
-                    className="absolute left-0 -bottom-1.5 w-full h-3 text-[#F4A900]"
+                    className="absolute left-0 -bottom-1.5 w-full h-3 text-[#4B2A92]"
                     fill="none"
                     preserveAspectRatio="none"
                     aria-hidden="true"
@@ -226,7 +226,7 @@ export default function CommerceCapabilities() {
                 </span>
               </h2>
 
-              <p className="mt-4 font-body text-xs sm:text-[13.5px] leading-relaxed text-[#4B4B48] max-w-xl">
+              <p className="mt-4 font-body text-xs sm:text-[13.5px] leading-relaxed text-[#746D7E] max-w-xl">
                 The tools behind the store: stock, catalogue, customers, marketing, offers and
                 delivery, in one workflow.
               </p>
@@ -264,29 +264,29 @@ export default function CommerceCapabilities() {
                       : 'opacity-0 translate-y-6 scale-[0.98]'
                   }`}
                 >
-                  <article className="group h-full rounded-2xl bg-white border border-[#E6E2D8] p-4 sm:p-5 flex items-stretch justify-between gap-3.5 shadow-[0_12px_30px_-14px_rgba(10,10,10,0.08)] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#F4A900] hover:shadow-[0_24px_48px_-14px_rgba(244,169,0,0.28)]">
+                  <article className="group h-full rounded-2xl bg-white border border-[#EEEAFF] p-4 sm:p-5 flex items-stretch justify-between gap-3.5 shadow-[0_12px_30px_-14px_rgba(33,26,49,0.08)] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#4B2A92] hover:shadow-[0_24px_48px_-14px_rgba(50,19,111,0.2)]">
                     {/* Left Text & CTA Pill */}
                     <div className="flex-1 min-w-0 flex flex-col justify-between gap-3.5">
                       <div className="flex flex-col gap-2">
-                        <span className="w-10 h-10 rounded-xl bg-[#FDF4DC] border border-[#F2C879]/80 text-[#D99500] flex items-center justify-center transition-all duration-300 group-hover:scale-110 group-hover:rotate-3 group-hover:bg-[#F4A900] group-hover:text-[#0A0A0A] group-hover:border-[#F4A900] shadow-sm">
+                        <span className="w-10 h-10 rounded-xl bg-[#EEEAFF] border border-[#DDD6F8] text-[#4B2A92] flex items-center justify-center transition-all duration-300 group-hover:scale-110 group-hover:rotate-3 group-hover:bg-[#32136F] group-hover:text-white group-hover:border-[#32136F] shadow-sm">
                           <Icon className="w-5 h-5" strokeWidth={2} />
                         </span>
-                        <h3 className="font-body font-bold text-[15px] sm:text-base text-[#0A0A0A] leading-snug mt-0.5">
+                        <h3 className="font-body font-bold text-[15px] sm:text-base text-[#211A31] leading-snug mt-0.5">
                           {cap.title}
                         </h3>
-                        <p className="font-body text-[11.5px] leading-[1.48] text-[#4B4B48]">
+                        <p className="font-body text-[11.5px] leading-[1.48] text-[#746D7E]">
                           {cap.description}
                         </p>
                       </div>
 
-                      <span className="inline-flex items-center gap-1.5 self-start px-3 py-1.5 rounded-full bg-gradient-to-r from-[#FDF0C7] to-[#F7D77E] border border-[#F2C879] font-body text-[10.5px] leading-tight font-bold text-[#0A0A0A] transition-all duration-300 group-hover:from-[#F4A900] group-hover:to-[#E8B94F] group-hover:border-[#D99500] group-hover:shadow-sm">
+                      <span className="inline-flex items-center gap-1.5 self-start px-3 py-1.5 rounded-full bg-[#EEEAFF] border border-[#DDD6F8] font-body text-[10.5px] leading-tight font-bold text-[#32136F] transition-all duration-300 group-hover:bg-[#32136F] group-hover:text-white group-hover:border-[#32136F] group-hover:shadow-sm">
                         <span>{cap.footer}</span>
                         <ArrowRight className="w-3.5 h-3.5 shrink-0 transition-transform duration-300 group-hover:translate-x-1" />
                       </span>
                     </div>
 
                     {/* Right Studio Visual Frame */}
-                    <div className="w-[108px] sm:w-[122px] shrink-0 rounded-xl overflow-hidden bg-[#FAF6EC] border border-[#EFEAE0]">
+                    <div className="w-[108px] sm:w-[122px] shrink-0 rounded-xl overflow-hidden bg-[#F6F3FF] border border-[#EEEAFF]">
                       <img
                         src={media.image}
                         alt={cap.title}
@@ -301,43 +301,43 @@ export default function CommerceCapabilities() {
         </div>
       </section>
 
-      {/* 6-Step Workflow Diagram — exact horizontal pipeline matching reference design */}
+      {/* 6-Step Workflow Diagram — horizontal pipeline */}
       <section
         id="commerce-flow"
-        className="relative w-full overflow-hidden bg-gradient-to-b from-[#FAF8F2] via-[#FFFFFF] to-[#FAF3E1] border-b border-[#E6E2D8] py-14 sm:py-20"
+        className="relative w-full overflow-hidden bg-gradient-to-b from-[#FFFDFB] via-[#FFFFFF] to-[#F6F3FF] border-b border-[#EEEAFF] py-14 sm:py-20"
       >
-        {/* Soft Champagne Gold corner waves */}
+        {/* Soft Lavender corner waves */}
         <svg
           viewBox="0 0 1440 620"
           preserveAspectRatio="none"
-          className="pointer-events-none absolute inset-0 w-full h-full opacity-50"
+          className="pointer-events-none absolute inset-0 w-full h-full opacity-55"
           fill="none"
           aria-hidden="true"
         >
-          <path d="M-40 480 C 120 430, 240 560, 360 640 L -40 640 Z" fill="#F2C879" fillOpacity="0.28" />
-          <path d="M1480 450 C 1280 480, 1180 570, 1080 640 L 1480 640 Z" fill="#F4A900" fillOpacity="0.2" />
+          <path d="M-40 480 C 120 430, 240 560, 360 640 L -40 640 Z" fill="#EEEAFF" fillOpacity="0.85" />
+          <path d="M1480 450 C 1280 480, 1180 570, 1080 640 L 1480 640 Z" fill="#4B2A92" fillOpacity="0.14" />
         </svg>
 
         <div className="relative z-10 max-w-7xl w-full mx-auto px-6 flex flex-col gap-10">
           {/* Header with horizontal lines, Times New Roman title & underline */}
           <div className="text-center flex flex-col items-center gap-3">
             <div className="inline-flex items-center gap-3">
-              <span className="w-8 sm:w-12 h-px bg-[#D99500]/75" aria-hidden="true" />
-              <span className="font-body text-[10.5px] sm:text-[11px] font-bold tracking-[0.14em] uppercase text-[#0A0A0A]">
+              <span className="w-8 sm:w-12 h-px bg-[#4B2A92]/60" aria-hidden="true" />
+              <span className="font-body text-[10.5px] sm:text-[11px] font-bold tracking-[0.14em] uppercase text-[#211A31]">
                 VEERHA COMMERCE
               </span>
-              <span className="w-8 sm:w-12 h-px bg-[#D99500]/75" aria-hidden="true" />
+              <span className="w-8 sm:w-12 h-px bg-[#4B2A92]/60" aria-hidden="true" />
             </div>
 
-            <h2 className="font-serif text-3xl sm:text-[42px] lg:text-[46px] font-bold leading-[1.12] text-[#0A0A0A] tracking-tight">
+            <h2 className="font-serif text-3xl sm:text-[42px] lg:text-[46px] font-bold leading-[1.12] text-[#211A31] tracking-tight">
               From first message to repeat
               <br />
               order.{' '}
-              <span className="relative inline-block italic text-[#D99500]">
+              <span className="relative inline-block italic text-[#32136F]">
                 Automatically.
                 <svg
                   viewBox="0 0 220 14"
-                  className="absolute left-0 -bottom-1.5 w-full h-3 text-[#F4A900]"
+                  className="absolute left-0 -bottom-1.5 w-full h-3 text-[#4B2A92]"
                   fill="none"
                   preserveAspectRatio="none"
                   aria-hidden="true"
@@ -354,7 +354,7 @@ export default function CommerceCapabilities() {
               </span>
             </h2>
 
-            <p className="font-body text-xs sm:text-sm text-[#4B4B48] max-w-xl mt-1">
+            <p className="font-body text-xs sm:text-sm text-[#746D7E] max-w-xl mt-1">
               Shoppers ask, buy and come back in the chats they already use, while your team handles
               what matters in the background.
             </p>
@@ -364,8 +364,8 @@ export default function CommerceCapabilities() {
           <div className="relative">
             <div className="flex flex-col lg:flex-row items-stretch lg:items-center gap-4 lg:gap-0">
               {/* Left 4-Channel Box */}
-              <div className="w-full lg:w-[235px] shrink-0 rounded-2xl bg-[#FDF6E7]/90 border border-[#F2C879]/75 p-4 shadow-sm flex flex-col gap-3">
-                <p className="font-body text-xs font-bold text-[#0A0A0A] text-center leading-snug">
+              <div className="w-full lg:w-[235px] shrink-0 rounded-2xl bg-[#F6F3FF] border border-[#DDD6F8] p-4 shadow-sm flex flex-col gap-3">
+                <p className="font-body text-xs font-bold text-[#211A31] text-center leading-snug">
                   Inquiries from every
                   <br />
                   channel
@@ -378,16 +378,16 @@ export default function CommerceCapabilities() {
                         key={ch.name}
                         className={`p-2.5 rounded-xl border flex items-center gap-2.5 transition-all duration-300 cursor-default ${
                           isStoreHighlight
-                            ? 'bg-[#FDF4DC] border-[#F4A900] shadow-sm translate-x-0.5'
-                            : 'bg-white border-[#E6E2D8] hover:border-[#F4A900] hover:translate-x-0.5'
+                            ? 'bg-[#EEEAFF] border-[#4B2A92] shadow-sm translate-x-0.5'
+                            : 'bg-white border-[#EEEAFF] hover:border-[#4B2A92] hover:translate-x-0.5'
                         }`}
                       >
                         <ChannelBrandIcon name={ch.name} />
                         <div className="min-w-0">
-                          <p className="font-body text-[11.5px] font-bold text-[#0A0A0A] leading-tight">
+                          <p className="font-body text-[11.5px] font-bold text-[#211A31] leading-tight">
                             {ch.name}
                           </p>
-                          <p className="font-body text-[10px] text-[#4B4B48] truncate">{ch.detail}</p>
+                          <p className="font-body text-[10px] text-[#746D7E] truncate">{ch.detail}</p>
                         </div>
                       </div>
                     );
@@ -397,32 +397,32 @@ export default function CommerceCapabilities() {
 
               {/* Curved Connector Bracket with Animated Signal Pulse -> Step 01 */}
               <svg
-                className="hidden lg:block w-8 h-52 shrink-0 text-[#D99500]"
+                className="hidden lg:block w-8 h-52 shrink-0 text-[#4B2A92]"
                 viewBox="0 0 32 208"
                 fill="none"
                 aria-hidden="true"
               >
                 <path
                   d="M0 32 C12 32, 12 32, 12 48 V160 C12 176, 12 176, 0 176"
-                  stroke="#E8B94F"
+                  stroke="#DDD6F8"
                   strokeWidth="1.6"
                   strokeLinecap="round"
                 />
                 <path
                   id="channelFeedArrow"
                   d="M12 104 H29"
-                  stroke="#D99500"
+                  stroke="#4B2A92"
                   strokeWidth="1.75"
                   strokeLinecap="round"
                 />
                 <path
                   d="M25 99.5L29.5 104L25 108.5"
-                  stroke="#D99500"
+                  stroke="#4B2A92"
                   strokeWidth="1.75"
                   strokeLinecap="round"
                   strokeLinejoin="round"
                 />
-                <circle r="2.8" fill="#F4A900">
+                <circle r="2.8" fill="#32136F">
                   <animateMotion dur="1.4s" repeatCount="indefinite">
                     <mpath href="#channelFeedArrow" />
                   </animateMotion>
@@ -439,16 +439,16 @@ export default function CommerceCapabilities() {
                       onMouseEnter={() => setActiveStep(idx)}
                       className={`group relative rounded-2xl pt-7 pb-5 px-3.5 flex flex-col items-center text-center justify-start gap-2.5 transition-all duration-300 cursor-default ${
                         isCurrent
-                          ? 'bg-[#FEF7E3] border-2 border-[#D99500] shadow-[0_18px_38px_-14px_rgba(244,169,0,0.42)] -translate-y-1.5'
-                          : 'bg-white border border-[#E6E2D8] shadow-[0_10px_24px_-14px_rgba(10,10,10,0.08)] hover:bg-[#FEFBF2] hover:border-[#F4A900] hover:-translate-y-1.5 hover:shadow-[0_18px_34px_-14px_rgba(244,169,0,0.28)]'
+                          ? 'bg-[#F6F3FF] border-2 border-[#32136F] shadow-[0_18px_38px_-14px_rgba(50,19,111,0.3)] -translate-y-1.5'
+                          : 'bg-white border border-[#EEEAFF] shadow-[0_10px_24px_-14px_rgba(33,26,49,0.08)] hover:bg-[#F6F3FF] hover:border-[#4B2A92] hover:-translate-y-1.5 hover:shadow-[0_18px_34px_-14px_rgba(50,19,111,0.2)]'
                       }`}
                     >
                       {/* Overlapping Number Badge at Top Center */}
                       <span
                         className={`absolute -top-3 left-1/2 -translate-x-1/2 px-3.5 py-0.5 rounded-full font-body text-[11px] font-bold transition-all duration-300 ${
                           isCurrent
-                            ? 'bg-[#D99500] text-white shadow-md scale-105'
-                            : 'bg-[#F7E7BE] text-[#4B4B48] group-hover:bg-[#F4A900] group-hover:text-[#0A0A0A]'
+                            ? 'bg-[#32136F] text-white shadow-md scale-105'
+                            : 'bg-[#EEEAFF] text-[#32136F] group-hover:bg-[#32136F] group-hover:text-white'
                         }`}
                       >
                         {item.step}
@@ -458,10 +458,10 @@ export default function CommerceCapabilities() {
                         <StepIllustration idx={idx} isActive={isCurrent} />
                       </div>
 
-                      <h3 className="font-body text-[13.5px] font-bold text-[#0A0A0A] leading-tight mt-0.5">
+                      <h3 className="font-body text-[13.5px] font-bold text-[#211A31] leading-tight mt-0.5">
                         {item.title}
                       </h3>
-                      <p className="font-body text-[11px] leading-[1.45] text-[#4B4B48]">
+                      <p className="font-body text-[11px] leading-[1.45] text-[#746D7E]">
                         {item.description}
                       </p>
                     </div>
@@ -473,13 +473,13 @@ export default function CommerceCapabilities() {
             {/* Bottom Connector Lines + Centered CRM Capsule */}
             <div className="relative mt-6 lg:mt-8 flex flex-col items-center">
               <div className="hidden lg:block w-full max-w-[92%] h-6 relative" aria-hidden="true">
-                <div className="absolute inset-x-0 top-0 h-5 border-b border-l border-r border-[#D99500]/55 rounded-b-2xl" />
+                <div className="absolute inset-x-0 top-0 h-5 border-b border-l border-r border-[#4B2A92]/40 rounded-b-2xl" />
               </div>
-              <div className="relative z-10 lg:-mt-3 inline-flex items-center gap-2.5 px-6 py-2.5 rounded-full bg-[#FDF4DC] border border-[#F2C879] shadow-sm font-body text-xs text-[#0A0A0A] transition-all duration-300 hover:border-[#F4A900] hover:shadow-md hover:-translate-y-0.5">
-                <Users className="w-4 h-4 text-[#D99500]" />
+              <div className="relative z-10 lg:-mt-3 inline-flex items-center gap-2.5 px-6 py-2.5 rounded-full bg-[#EEEAFF] border border-[#DDD6F8] shadow-sm font-body text-xs text-[#211A31] transition-all duration-300 hover:border-[#4B2A92] hover:shadow-md hover:-translate-y-0.5">
+                <Users className="w-4 h-4 text-[#4B2A92]" />
                 <span className="font-semibold">
                   Every chat, order and customer in{' '}
-                  <strong className="font-bold text-[#0A0A0A]">VEERHA CRM</strong>
+                  <strong className="font-bold text-[#32136F]">VEERHA CRM</strong>
                 </span>
               </div>
             </div>
@@ -488,25 +488,25 @@ export default function CommerceCapabilities() {
       </section>
 
       {/* Online + Offline Integrations */}
-      <section className="relative w-full overflow-hidden bg-gradient-to-b from-[#FAF8F2] via-[#FFFFFF] to-[#FAF3E1] border-b border-[#E6E2D8] py-16 sm:py-20">
+      <section className="relative w-full overflow-hidden bg-gradient-to-b from-[#FFFDFB] via-[#FFFFFF] to-[#F6F3FF] border-b border-[#EEEAFF] py-16 sm:py-20">
         <div className="max-w-6xl mx-auto px-6 flex flex-col gap-10">
           {/* Header with horizontal lines & Times New Roman two-tone title */}
           <div className="text-center flex flex-col items-center gap-3">
             <div className="inline-flex items-center gap-3">
-              <span className="w-8 sm:w-12 h-px bg-[#D99500]/75" aria-hidden="true" />
-              <span className="font-body text-[10.5px] sm:text-[11px] font-bold tracking-[0.14em] uppercase text-[#0A0A0A]">
+              <span className="w-8 sm:w-12 h-px bg-[#4B2A92]/60" aria-hidden="true" />
+              <span className="font-body text-[10.5px] sm:text-[11px] font-bold tracking-[0.14em] uppercase text-[#211A31]">
                 ONLINE + OFFLINE COMMERCE
               </span>
-              <span className="w-8 sm:w-12 h-px bg-[#D99500]/75" aria-hidden="true" />
+              <span className="w-8 sm:w-12 h-px bg-[#4B2A92]/60" aria-hidden="true" />
             </div>
 
-            <h2 className="font-serif text-3xl sm:text-[42px] lg:text-[46px] font-bold leading-[1.12] tracking-tight text-[#0A0A0A]">
+            <h2 className="font-serif text-3xl sm:text-[42px] lg:text-[46px] font-bold leading-[1.12] tracking-tight text-[#211A31]">
               Connect your storefront to
               <br />
-              <span className="text-[#D99500]">the rest of your business.</span>
+              <span className="text-[#32136F]">the rest of your business.</span>
             </h2>
 
-            <p className="font-body text-xs sm:text-sm text-[#4B4B48] max-w-xl mt-0.5 leading-relaxed">
+            <p className="font-body text-xs sm:text-sm text-[#746D7E] max-w-xl mt-0.5 leading-relaxed">
               Use VEERHA as the customer engagement and automation layer, connected to your commerce
               systems where integrations are available.
             </p>
@@ -515,18 +515,18 @@ export default function CommerceCapabilities() {
           {/* 2 Equal-Height Integration Cards */}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 items-stretch">
             {/* Card 1: Online & Offline Inventory Sync */}
-            <article className="group rounded-2xl bg-white border border-[#E6E2D8] p-6 sm:p-7 flex flex-col justify-between gap-6 shadow-[0_14px_34px_-14px_rgba(10,10,10,0.08)] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#F4A900] hover:shadow-[0_24px_48px_-14px_rgba(244,169,0,0.26)]">
+            <article className="group rounded-2xl bg-white border border-[#EEEAFF] p-6 sm:p-7 flex flex-col justify-between gap-6 shadow-[0_14px_34px_-14px_rgba(33,26,49,0.08)] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#4B2A92] hover:shadow-[0_24px_48px_-14px_rgba(50,19,111,0.18)]">
               <div className="flex flex-col gap-4">
                 <div className="flex items-center gap-3.5">
-                  <span className="w-11 h-11 rounded-xl bg-[#FDF4DC] border border-[#F2C879]/80 text-[#D99500] flex items-center justify-center shrink-0 transition-all duration-300 group-hover:scale-110 group-hover:rotate-3 group-hover:bg-[#F4A900] group-hover:text-[#0A0A0A] group-hover:border-[#F4A900] shadow-sm">
+                  <span className="w-11 h-11 rounded-xl bg-[#EEEAFF] border border-[#DDD6F8] text-[#4B2A92] flex items-center justify-center shrink-0 transition-all duration-300 group-hover:scale-110 group-hover:rotate-3 group-hover:bg-[#32136F] group-hover:text-white group-hover:border-[#32136F] shadow-sm">
                     <Layers className="w-5 h-5" strokeWidth={2} />
                   </span>
-                  <h3 className="font-serif text-xl sm:text-[22px] font-bold text-[#0A0A0A] leading-snug">
+                  <h3 className="font-serif text-xl sm:text-[22px] font-bold text-[#211A31] leading-snug">
                     Online &amp; Offline Inventory Sync
                   </h3>
                 </div>
 
-                <p className="font-body text-xs sm:text-[13px] leading-relaxed text-[#4B4B48]">
+                <p className="font-body text-xs sm:text-[13px] leading-relaxed text-[#746D7E]">
                   For omnichannel retailers, connect supported ecommerce, POS and inventory systems
                   to keep product availability aligned across online and physical stores.
                 </p>
@@ -540,10 +540,10 @@ export default function CommerceCapabilities() {
                   ].map((item) => (
                     <li
                       key={item}
-                      className="group/item flex items-start gap-2.5 font-body text-xs sm:text-[12.5px] font-medium text-[#0A0A0A] transition-transform duration-200 hover:translate-x-1"
+                      className="group/item flex items-start gap-2.5 font-body text-xs sm:text-[12.5px] font-medium text-[#211A31] transition-transform duration-200 hover:translate-x-1"
                     >
                       <Check
-                        className="w-4 h-4 text-[#D99500] shrink-0 mt-0.5 transition-transform duration-200 group-hover/item:scale-110"
+                        className="w-4 h-4 text-[#4B2A92] shrink-0 mt-0.5 transition-transform duration-200 group-hover/item:scale-110"
                         strokeWidth={2.6}
                       />
                       <span>{item}</span>
@@ -552,10 +552,10 @@ export default function CommerceCapabilities() {
                 </ul>
               </div>
 
-              <div className="rounded-xl bg-[#FDF6E7] border border-[#F2C879]/75 px-4 py-3.5 flex items-start gap-3 transition-colors duration-300 group-hover:bg-[#FDF2D6] group-hover:border-[#F4A900]/75">
-                <Info className="w-5 h-5 text-[#D99500] shrink-0 mt-0.5" strokeWidth={1.9} />
-                <p className="font-body text-[11px] sm:text-[11.5px] leading-relaxed text-[#4B4B48]">
-                  <strong className="font-bold text-[#D99500]">Important:</strong> VEERHA does not
+              <div className="rounded-xl bg-[#F6F3FF] border border-[#EEEAFF] px-4 py-3.5 flex items-start gap-3 transition-colors duration-300 group-hover:bg-[#EEEAFF] group-hover:border-[#DDD6F8]">
+                <Info className="w-5 h-5 text-[#4B2A92] shrink-0 mt-0.5" strokeWidth={1.9} />
+                <p className="font-body text-[11px] sm:text-[11.5px] leading-relaxed text-[#746D7E]">
+                  <strong className="font-bold text-[#32136F]">Important:</strong> VEERHA does not
                   automatically replace an inventory management or POS system. Sync behaviour
                   depends on connected platforms, APIs and the agreed integration scope.
                 </p>
@@ -563,18 +563,18 @@ export default function CommerceCapabilities() {
             </article>
 
             {/* Card 2: Store, Marketing & Support Integrations */}
-            <article className="group rounded-2xl bg-white border border-[#E6E2D8] p-6 sm:p-7 flex flex-col justify-between gap-6 shadow-[0_14px_34px_-14px_rgba(10,10,10,0.08)] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#F4A900] hover:shadow-[0_24px_48px_-14px_rgba(244,169,0,0.26)]">
+            <article className="group rounded-2xl bg-white border border-[#EEEAFF] p-6 sm:p-7 flex flex-col justify-between gap-6 shadow-[0_14px_34px_-14px_rgba(33,26,49,0.08)] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#4B2A92] hover:shadow-[0_24px_48px_-14px_rgba(50,19,111,0.18)]">
               <div className="flex flex-col gap-4">
                 <div className="flex items-center gap-3.5">
-                  <span className="w-11 h-11 rounded-xl bg-[#FDF4DC] border border-[#F2C879]/80 text-[#D99500] flex items-center justify-center shrink-0 transition-all duration-300 group-hover:scale-110 group-hover:-rotate-3 group-hover:bg-[#F4A900] group-hover:text-[#0A0A0A] group-hover:border-[#F4A900] shadow-sm">
+                  <span className="w-11 h-11 rounded-xl bg-[#EEEAFF] border border-[#DDD6F8] text-[#4B2A92] flex items-center justify-center shrink-0 transition-all duration-300 group-hover:scale-110 group-hover:-rotate-3 group-hover:bg-[#32136F] group-hover:text-white group-hover:border-[#32136F] shadow-sm">
                     <Plug className="w-5 h-5" strokeWidth={2} />
                   </span>
-                  <h3 className="font-serif text-xl sm:text-[22px] font-bold text-[#0A0A0A] leading-snug">
+                  <h3 className="font-serif text-xl sm:text-[22px] font-bold text-[#211A31] leading-snug">
                     Store, Marketing &amp; Support Integrations
                   </h3>
                 </div>
 
-                <p className="font-body text-xs sm:text-[13px] leading-relaxed text-[#4B4B48]">
+                <p className="font-body text-xs sm:text-[13px] leading-relaxed text-[#746D7E]">
                   Connect your ecommerce platform and selected business tools so customer
                   conversations can use relevant order, product and campaign context.
                 </p>
@@ -589,10 +589,10 @@ export default function CommerceCapabilities() {
                   ].map((item) => (
                     <li
                       key={item}
-                      className="group/item flex items-start gap-2.5 font-body text-xs sm:text-[12.5px] font-medium text-[#0A0A0A] transition-transform duration-200 hover:translate-x-1"
+                      className="group/item flex items-start gap-2.5 font-body text-xs sm:text-[12.5px] font-medium text-[#211A31] transition-transform duration-200 hover:translate-x-1"
                     >
                       <Check
-                        className="w-4 h-4 text-[#D99500] shrink-0 mt-0.5 transition-transform duration-200 group-hover/item:scale-110"
+                        className="w-4 h-4 text-[#4B2A92] shrink-0 mt-0.5 transition-transform duration-200 group-hover/item:scale-110"
                         strokeWidth={2.6}
                       />
                       <span>{item}</span>
@@ -601,9 +601,9 @@ export default function CommerceCapabilities() {
                 </ul>
               </div>
 
-              <div className="rounded-xl bg-[#FDF6E7] border border-[#F2C879]/75 px-4 py-3.5 flex items-start gap-3 transition-colors duration-300 group-hover:bg-[#FDF2D6] group-hover:border-[#F4A900]/75">
-                <Info className="w-5 h-5 text-[#D99500] shrink-0 mt-0.5" strokeWidth={1.9} />
-                <p className="font-body text-[11px] sm:text-[11.5px] leading-relaxed text-[#4B4B48]">
+              <div className="rounded-xl bg-[#F6F3FF] border border-[#EEEAFF] px-4 py-3.5 flex items-start gap-3 transition-colors duration-300 group-hover:bg-[#EEEAFF] group-hover:border-[#DDD6F8]">
+                <Info className="w-5 h-5 text-[#4B2A92] shrink-0 mt-0.5" strokeWidth={1.9} />
+                <p className="font-body text-[11px] sm:text-[11.5px] leading-relaxed text-[#746D7E]">
                   Specific platform compatibility, sync frequency, data access and third-party
                   charges should be verified before implementation.
                 </p>

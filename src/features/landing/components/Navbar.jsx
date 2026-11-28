@@ -66,10 +66,10 @@ export default function Navbar() {
             aria-hidden="true"
             className="transition-transform duration-300 group-hover:scale-105"
           >
-            <rect x="2" y="2" width="20" height="20" rx="5" stroke="#0A0A0A" strokeWidth="1.75" />
+            <rect x="2" y="2" width="20" height="20" rx="5" stroke="#211A31" strokeWidth="1.75" />
             <path
               d="M7 8.5L12 16.5L17 8.5"
-              stroke="#F4A900"
+              stroke="#32136F"
               strokeWidth="2.2"
               strokeLinecap="round"
               strokeLinejoin="round"
@@ -170,7 +170,7 @@ export default function Navbar() {
           </a>
           <a
             href="#contact"
-            className="group hover-pill inline-flex items-center gap-1 px-4 py-1.5 rounded-full bg-[#F4A900] text-[#0A0A0A] font-body text-xs font-bold hover:bg-[#E8B94F] shadow-sm"
+            className="group hover-pill inline-flex items-center gap-1 px-4 py-1.5 rounded-full bg-[#32136F] text-white font-body text-xs font-bold hover:bg-[#4B2A92] shadow-sm"
           >
             <span>Book a demo</span>
             <span

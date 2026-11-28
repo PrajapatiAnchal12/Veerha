@@ -82,21 +82,20 @@ export default function FaqSection() {
     <section
       ref={sectionRef}
       id="faq"
-      className="relative w-full overflow-hidden bg-[#FAF8F2] border-b border-[#E6E2D8] py-10 sm:py-12 lg:py-14"
+      className="relative w-full overflow-hidden bg-[#FFFDFB] border-b border-[#EEEAFF] py-10 sm:py-12 lg:py-14"
     >
-      {/* Decorative soft golden-ivory wave accents */}
+      {/* Decorative soft lavender wave accents */}
       <svg
         viewBox="0 0 1440 480"
         preserveAspectRatio="none"
-        className="pointer-events-none absolute inset-0 w-full h-full opacity-55"
+        className="pointer-events-none absolute inset-0 w-full h-full opacity-75"
         fill="none"
         aria-hidden="true"
       >
-        <path d="M0 0 H380 C 310 110, 140 160, 0 240 Z" fill="#FDF4DC" fillOpacity="0.45" />
+        <path d="M0 0 H380 C 310 110, 140 160, 0 240 Z" fill="#F6F3FF" />
         <path
           d="M-40 430 C 260 365, 580 470, 920 420 C 1180 385, 1320 340, 1480 270 L 1480 480 L -40 480 Z"
-          fill="#FDF4DC"
-          fillOpacity="0.35"
+          fill="#F6F3FF"
         />
       </svg>
 
@@ -105,7 +104,7 @@ export default function FaqSection() {
         <div className="lg:col-span-5 flex items-center justify-center py-6 sm:py-4">
           <div className="relative w-[260px] h-[260px] sm:w-[325px] sm:h-[325px] lg:w-[350px] lg:h-[350px]">
             {/* Circular Photo */}
-            <div className="pointer-events-none absolute inset-0 rounded-full ring-4 ring-white shadow-[0_24px_50px_-14px_rgba(10,10,10,0.16)] overflow-hidden">
+            <div className="pointer-events-none absolute inset-0 rounded-full ring-4 ring-white shadow-[0_24px_50px_-14px_rgba(33,26,49,0.16)] overflow-hidden">
               <img
                 src={faqWorkspace}
                 alt="VEERHA platform workspace"
@@ -116,7 +115,7 @@ export default function FaqSection() {
             {/* Playful Top-Right Spark Strokes */}
             <svg
               viewBox="0 0 36 36"
-              className="pointer-events-none absolute -top-2 right-6 sm:right-8 w-8 h-8 text-[#F4A900] animate-pulse"
+              className="pointer-events-none absolute -top-2 right-6 sm:right-8 w-8 h-8 text-[#4B2A92] animate-pulse"
               fill="none"
               aria-hidden="true"
             >
@@ -126,21 +125,21 @@ export default function FaqSection() {
             </svg>
 
             {/* Continuous Circular Orbit Ring + 4 Upright Counter-Rotating Icon Cards */}
-            <div className="group/orbit pointer-events-none absolute -inset-4 rounded-full border border-[#F4A900]/60 animate-orbit-cw group-hover/orbit:[animation-play-state:paused] z-20">
+            <div className="group/orbit pointer-events-none absolute -inset-4 rounded-full border border-[#4B2A92]/40 animate-orbit-cw group-hover/orbit:[animation-play-state:paused] z-20">
               {/* Top (0 deg) */}
               <div className="pointer-events-auto group/item absolute -top-5 left-1/2 -translate-x-1/2">
                 <div
                   title="Quick Answers"
-                  className="relative animate-orbit-ccw group-hover/orbit:[animation-play-state:paused] cursor-pointer rounded-2xl bg-white border border-[#E6E2D8] px-3 py-2 shadow-[0_14px_30px_-8px_rgba(10,10,10,0.14)] flex items-center gap-2 transition-transform duration-200 group-hover/item:scale-110 group-hover/item:border-[#F4A900]"
+                  className="relative animate-orbit-ccw group-hover/orbit:[animation-play-state:paused] cursor-pointer rounded-2xl bg-white border border-[#EEEAFF] px-3 py-2 shadow-[0_14px_30px_-8px_rgba(33,26,49,0.14)] flex items-center gap-2 transition-transform duration-200 group-hover/item:scale-110 group-hover/item:border-[#4B2A92]"
                 >
-                  <span className="w-7 h-6 rounded-lg bg-[#F4A900] text-[#0A0A0A] font-display text-xs font-extrabold flex items-center justify-center shadow-sm">
+                  <span className="w-7 h-6 rounded-lg bg-[#32136F] text-white font-display text-xs font-extrabold flex items-center justify-center shadow-sm">
                     ?
                   </span>
                   <div className="flex flex-col gap-1">
-                    <span className="w-10 h-1.5 rounded-full bg-[#0A0A0A]" />
-                    <span className="w-7 h-1.5 rounded-full bg-[#F2C879]" />
+                    <span className="w-10 h-1.5 rounded-full bg-[#211A31]" />
+                    <span className="w-7 h-1.5 rounded-full bg-[#EEEAFF]" />
                   </div>
-                  <span className="pointer-events-none absolute -top-8 left-1/2 -translate-x-1/2 px-2.5 py-1 rounded-full bg-[#0A0A0A] text-[#F4A900] font-body text-[10.5px] font-semibold whitespace-nowrap shadow-md opacity-0 translate-y-1 transition-all duration-200 group-hover/item:opacity-100 group-hover/item:translate-y-0">
+                  <span className="pointer-events-none absolute -top-8 left-1/2 -translate-x-1/2 px-2.5 py-1 rounded-full bg-[#32136F] text-white font-body text-[10.5px] font-semibold whitespace-nowrap shadow-md opacity-0 translate-y-1 transition-all duration-200 group-hover/item:opacity-100 group-hover/item:translate-y-0">
                     Quick Answers
                   </span>
                 </div>
@@ -150,10 +149,10 @@ export default function FaqSection() {
               <div className="pointer-events-auto group/item absolute top-1/2 -right-6 -translate-y-1/2">
                 <div
                   title="Dedicated Support"
-                  className="relative animate-orbit-ccw group-hover/orbit:[animation-play-state:paused] cursor-pointer w-12 h-12 rounded-2xl bg-white border border-[#E6E2D8] shadow-[0_14px_30px_-8px_rgba(10,10,10,0.14)] flex items-center justify-center transition-transform duration-200 group-hover/item:scale-110 group-hover/item:border-[#F4A900]"
+                  className="relative animate-orbit-ccw group-hover/orbit:[animation-play-state:paused] cursor-pointer w-12 h-12 rounded-2xl bg-white border border-[#EEEAFF] shadow-[0_14px_30px_-8px_rgba(33,26,49,0.14)] flex items-center justify-center transition-transform duration-200 group-hover/item:scale-110 group-hover/item:border-[#4B2A92]"
                 >
-                  <Headset className="w-6 h-6 text-[#D99500]" strokeWidth={2} />
-                  <span className="pointer-events-none absolute -top-8 left-1/2 -translate-x-1/2 px-2.5 py-1 rounded-full bg-[#0A0A0A] text-[#F4A900] font-body text-[10.5px] font-semibold whitespace-nowrap shadow-md opacity-0 translate-y-1 transition-all duration-200 group-hover/item:opacity-100 group-hover/item:translate-y-0">
+                  <Headset className="w-6 h-6 text-[#4B2A92]" strokeWidth={2} />
+                  <span className="pointer-events-none absolute -top-8 left-1/2 -translate-x-1/2 px-2.5 py-1 rounded-full bg-[#32136F] text-white font-body text-[10.5px] font-semibold whitespace-nowrap shadow-md opacity-0 translate-y-1 transition-all duration-200 group-hover/item:opacity-100 group-hover/item:translate-y-0">
                     Dedicated Support
                   </span>
                 </div>
@@ -163,10 +162,10 @@ export default function FaqSection() {
               <div className="pointer-events-auto group/item absolute -bottom-6 left-1/2 -translate-x-1/2">
                 <div
                   title="Smart Setup"
-                  className="relative animate-orbit-ccw group-hover/orbit:[animation-play-state:paused] cursor-pointer w-12 h-12 rounded-2xl bg-white border border-[#E6E2D8] shadow-[0_14px_30px_-8px_rgba(10,10,10,0.14)] flex items-center justify-center transition-transform duration-200 group-hover/item:scale-110 group-hover/item:border-[#F4A900]"
+                  className="relative animate-orbit-ccw group-hover/orbit:[animation-play-state:paused] cursor-pointer w-12 h-12 rounded-2xl bg-white border border-[#EEEAFF] shadow-[0_14px_30px_-8px_rgba(33,26,49,0.14)] flex items-center justify-center transition-transform duration-200 group-hover/item:scale-110 group-hover/item:border-[#4B2A92]"
                 >
-                  <Lightbulb className="w-6 h-6 text-[#D99500]" strokeWidth={2} />
-                  <span className="pointer-events-none absolute -top-8 left-1/2 -translate-x-1/2 px-2.5 py-1 rounded-full bg-[#0A0A0A] text-[#F4A900] font-body text-[10.5px] font-semibold whitespace-nowrap shadow-md opacity-0 translate-y-1 transition-all duration-200 group-hover/item:opacity-100 group-hover/item:translate-y-0">
+                  <Lightbulb className="w-6 h-6 text-[#4B2A92]" strokeWidth={2} />
+                  <span className="pointer-events-none absolute -top-8 left-1/2 -translate-x-1/2 px-2.5 py-1 rounded-full bg-[#32136F] text-white font-body text-[10.5px] font-semibold whitespace-nowrap shadow-md opacity-0 translate-y-1 transition-all duration-200 group-hover/item:opacity-100 group-hover/item:translate-y-0">
                     Smart Setup
                   </span>
                 </div>
@@ -176,10 +175,10 @@ export default function FaqSection() {
               <div className="pointer-events-auto group/item absolute top-1/2 -left-6 -translate-y-1/2">
                 <div
                   title="Instant Chat"
-                  className="relative animate-orbit-ccw group-hover/orbit:[animation-play-state:paused] cursor-pointer w-12 h-12 rounded-2xl bg-white border border-[#E6E2D8] shadow-[0_14px_30px_-8px_rgba(10,10,10,0.14)] flex items-center justify-center transition-transform duration-200 group-hover/item:scale-110 group-hover/item:border-[#F4A900]"
+                  className="relative animate-orbit-ccw group-hover/orbit:[animation-play-state:paused] cursor-pointer w-12 h-12 rounded-2xl bg-white border border-[#EEEAFF] shadow-[0_14px_30px_-8px_rgba(33,26,49,0.14)] flex items-center justify-center transition-transform duration-200 group-hover/item:scale-110 group-hover/item:border-[#4B2A92]"
                 >
-                  <MessageSquare className="w-6 h-6 text-[#D99500]" strokeWidth={2} />
-                  <span className="pointer-events-none absolute -top-8 left-1/2 -translate-x-1/2 px-2.5 py-1 rounded-full bg-[#0A0A0A] text-[#F4A900] font-body text-[10.5px] font-semibold whitespace-nowrap shadow-md opacity-0 translate-y-1 transition-all duration-200 group-hover/item:opacity-100 group-hover/item:translate-y-0">
+                  <MessageSquare className="w-6 h-6 text-[#4B2A92]" strokeWidth={2} />
+                  <span className="pointer-events-none absolute -top-8 left-1/2 -translate-x-1/2 px-2.5 py-1 rounded-full bg-[#32136F] text-white font-body text-[10.5px] font-semibold whitespace-nowrap shadow-md opacity-0 translate-y-1 transition-all duration-200 group-hover/item:opacity-100 group-hover/item:translate-y-0">
                     Instant Chat
                   </span>
                 </div>
@@ -191,17 +190,17 @@ export default function FaqSection() {
         {/* Right: Heading + Interactive Accordion */}
         <div className="lg:col-span-7 flex flex-col">
           <div className="flex flex-col items-start">
-            <span className="inline-flex items-center px-3.5 py-1 rounded-full bg-[#FDF4DC] border border-[#F2C879] text-[#0A0A0A] font-body text-[11px] font-bold tracking-[0.08em] uppercase">
+            <span className="inline-flex items-center px-3.5 py-1 rounded-full bg-[#EEEAFF] border border-[#DDD6F8] text-[#32136F] font-body text-[11px] font-bold tracking-[0.08em] uppercase">
               FAQ
             </span>
 
-            <h2 className="mt-2.5 font-display text-2xl sm:text-[34px] lg:text-[38px] font-bold tracking-tight leading-[1.16] text-[#0A0A0A]">
+            <h2 className="mt-2.5 font-display text-2xl sm:text-[34px] lg:text-[38px] font-bold tracking-tight leading-[1.16] text-[#211A31]">
               Frequently Asked{' '}
-              <span className="relative inline-block text-[#0A0A0A]">
+              <span className="relative inline-block text-[#4B2A92]">
                 Questions
                 <svg
                   viewBox="0 0 210 12"
-                  className="absolute left-0 -bottom-1 w-full h-2.5 text-[#F4A900]"
+                  className="absolute left-0 -bottom-1 w-full h-2.5 text-[#4B2A92]"
                   fill="none"
                   preserveAspectRatio="none"
                   aria-hidden="true"
@@ -216,7 +215,7 @@ export default function FaqSection() {
               </span>
             </h2>
 
-            <p className="mt-3 font-body text-xs sm:text-[13.5px] text-[#4B4B48]">
+            <p className="mt-3 font-body text-xs sm:text-[13.5px] text-[#746D7E]">
               Find quick answers to common questions about VEERHA, pricing, features and setup.
             </p>
           </div>
@@ -238,8 +237,8 @@ export default function FaqSection() {
                   <div
                     className={`overflow-hidden rounded-2xl transition-all duration-200 bg-white ${
                       isOpen
-                        ? 'border-2 border-[#0A0A0A] shadow-[0_14px_32px_-10px_rgba(10,10,10,0.14)]'
-                        : 'border border-[#E6E2D8] shadow-[0_4px_14px_-6px_rgba(10,10,10,0.06)] hover:border-[#E8B94F]'
+                        ? 'border-2 border-[#32136F] shadow-[0_14px_32px_-10px_rgba(50,19,111,0.16)]'
+                        : 'border border-[#EEEAFF] shadow-[0_4px_14px_-6px_rgba(33,26,49,0.06)] hover:border-[#4B2A92]/60'
                     }`}
                   >
                     <button
@@ -248,13 +247,13 @@ export default function FaqSection() {
                       onClick={() => setOpenIndex(isOpen ? -1 : idx)}
                       className={`w-full px-4 sm:px-5 py-3.5 flex items-center justify-between gap-3 text-left transition-colors duration-200 ${
                         isOpen
-                          ? 'bg-[#0A0A0A] text-[#FAF8F2]'
-                          : 'bg-white text-[#0A0A0A] hover:bg-[#FAF8F2]'
+                          ? 'bg-[#32136F] text-white'
+                          : 'bg-white text-[#211A31] hover:bg-[#F6F3FF]'
                       }`}
                     >
                       <span className="flex items-center gap-3 min-w-0">
                         {!isOpen && Icon && (
-                          <Icon className="w-4 h-4 text-[#D99500] shrink-0" />
+                          <Icon className="w-4 h-4 text-[#4B2A92] shrink-0" />
                         )}
                         <span className="font-display text-xs sm:text-[14px] font-bold leading-snug">
                           {question}
@@ -262,9 +261,9 @@ export default function FaqSection() {
                       </span>
                       <span className="shrink-0">
                         {isOpen ? (
-                          <Minus className="w-4 h-4 text-[#F4A900]" />
+                          <Minus className="w-4 h-4 text-[#EEEAFF]" />
                         ) : (
-                          <Plus className="w-4 h-4 text-[#0A0A0A]" />
+                          <Plus className="w-4 h-4 text-[#211A31]" />
                         )}
                       </span>
                     </button>
@@ -276,7 +275,7 @@ export default function FaqSection() {
                       }`}
                     >
                       <div className="overflow-hidden">
-                        <p className="px-4 sm:px-5 py-3.5 font-body text-xs sm:text-[13px] leading-relaxed text-[#4B4B48] bg-white">
+                        <p className="px-4 sm:px-5 py-3.5 font-body text-xs sm:text-[13px] leading-relaxed text-[#746D7E] bg-white">
                           {answer}
                         </p>
                       </div>

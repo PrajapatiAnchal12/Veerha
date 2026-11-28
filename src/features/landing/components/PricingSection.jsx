@@ -57,13 +57,13 @@ function formatINR(amount) {
   return `₹${amount.toLocaleString('en-IN')}`;
 }
 
-/** VEERHA 3D Core Chip & Pedestal with 4 continuously orbiting Warm Amber capability tiles */
+/** VEERHA 3D Core Chip & Pedestal with 4 continuously orbiting Deep Purple capability tiles */
 function HeroVeerhaCoreVisual() {
   return (
     <div className="relative w-full max-w-[440px] h-[250px] sm:h-[290px] lg:h-[310px] mx-auto lg:ml-auto lg:mr-0 flex items-center justify-center select-none">
-      {/* Subtle warm radial glow behind the pedestal */}
+      {/* Subtle lavender radial glow behind the pedestal */}
       <div
-        className="pointer-events-none absolute inset-6 rounded-full bg-[radial-gradient(circle,rgba(244,169,0,0.18)_0%,rgba(242,200,121,0.08)_55%,transparent_75%)] blur-2xl"
+        className="pointer-events-none absolute inset-6 rounded-full bg-[radial-gradient(circle,rgba(75,42,146,0.22)_0%,rgba(238,234,255,0.22)_55%,transparent_75%)] blur-2xl"
         aria-hidden="true"
       />
       <img
@@ -77,13 +77,13 @@ function HeroVeerhaCoreVisual() {
         }}
       />
 
-      {/* 4 Glossy 3D Warm Amber Floating Capability Icons continuously orbiting */}
+      {/* 4 Glossy 3D Deep Purple Floating Capability Icons continuously orbiting */}
       <div className="group/orbit pointer-events-none absolute w-[205px] h-[205px] sm:w-[234px] sm:h-[234px] lg:w-[248px] lg:h-[248px] rounded-full animate-orbit-cw hover:[animation-play-state:paused] z-20">
         {HERO_ORBIT_ICONS.map(({ title, Icon, posClass }) => (
           <div key={title} className={`pointer-events-auto group/tile absolute ${posClass}`}>
-            <div className="relative animate-orbit-ccw group-hover/orbit:[animation-play-state:paused] w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-br from-[#F7C95C] via-[#F4A900] to-[#C98200] text-white border border-[#FCE3A6]/80 shadow-[0_14px_26px_-6px_rgba(217,149,0,0.55),inset_0_2px_3px_rgba(255,255,255,0.55)] flex items-center justify-center cursor-pointer transition-transform duration-200 group-hover/tile:scale-110">
+            <div className="relative animate-orbit-ccw group-hover/orbit:[animation-play-state:paused] w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-br from-[#6D47C7] via-[#4B2A92] to-[#32136F] text-white border border-[#EEEAFF]/80 shadow-[0_14px_26px_-6px_rgba(50,19,111,0.52),inset_0_2px_3px_rgba(255,255,255,0.45)] flex items-center justify-center cursor-pointer transition-transform duration-200 group-hover/tile:scale-110">
               <Icon className="w-6 h-6 sm:w-7 sm:h-7 drop-shadow-sm" strokeWidth={2.2} />
-              <span className="pointer-events-none absolute -top-8 left-1/2 -translate-x-1/2 px-2.5 py-1 rounded-full bg-[#0A0A0A] text-[#F4A900] font-body text-[10.5px] font-semibold whitespace-nowrap shadow-md opacity-0 translate-y-1 transition-all duration-200 group-hover/tile:opacity-100 group-hover/tile:translate-y-0">
+              <span className="pointer-events-none absolute -top-8 left-1/2 -translate-x-1/2 px-2.5 py-1 rounded-full bg-[#211A31] text-[#EEEAFF] font-body text-[10.5px] font-semibold whitespace-nowrap shadow-md opacity-0 translate-y-1 transition-all duration-200 group-hover/tile:opacity-100 group-hover/tile:translate-y-0">
                 {title}
               </span>
             </div>
@@ -125,9 +125,9 @@ export default function PricingSection() {
     <section
       ref={sectionRef}
       id="pricing"
-      className="relative w-full overflow-hidden bg-gradient-to-br from-[#FAF8F2] via-[#FFFFFF] to-[#F7F1E1] border-b border-[#E6E2D8] py-8 sm:py-10 lg:py-12"
+      className="relative w-full overflow-hidden bg-gradient-to-br from-[#FFFDFB] via-[#FFFFFF] to-[#F6F3FF] border-b border-[#EEEAFF] py-8 sm:py-10 lg:py-12"
     >
-      {/* Flowing Warm Amber & Champagne Gold Ribbon Waves matching reference composition */}
+      {/* Flowing Soft Lavender & Deep Purple Ribbon Waves */}
       <svg
         viewBox="0 0 1440 520"
         preserveAspectRatio="none"
@@ -136,34 +136,34 @@ export default function PricingSection() {
         aria-hidden="true"
       >
         <defs>
-          <linearGradient id="amberWaveTopRight" x1="60%" y1="0%" x2="100%" y2="85%">
-            <stop offset="0%" stopColor="#FDF4DC" stopOpacity="0" />
-            <stop offset="55%" stopColor="#F2C879" stopOpacity="0.28" />
-            <stop offset="100%" stopColor="#F4A900" stopOpacity="0.22" />
+          <linearGradient id="purpleWaveTopRight" x1="60%" y1="0%" x2="100%" y2="85%">
+            <stop offset="0%" stopColor="#EEEAFF" stopOpacity="0" />
+            <stop offset="55%" stopColor="#D7CDF8" stopOpacity="0.34" />
+            <stop offset="100%" stopColor="#4B2A92" stopOpacity="0.18" />
           </linearGradient>
-          <linearGradient id="amberWaveBottom" x1="0%" y1="40%" x2="100%" y2="100%">
-            <stop offset="0%" stopColor="#F2C879" stopOpacity="0.22" />
-            <stop offset="50%" stopColor="#FAF8F2" stopOpacity="0.05" />
-            <stop offset="100%" stopColor="#E8B94F" stopOpacity="0.2" />
+          <linearGradient id="purpleWaveBottom" x1="0%" y1="40%" x2="100%" y2="100%">
+            <stop offset="0%" stopColor="#EEEAFF" stopOpacity="0.45" />
+            <stop offset="50%" stopColor="#F6F3FF" stopOpacity="0.12" />
+            <stop offset="100%" stopColor="#4B2A92" stopOpacity="0.14" />
           </linearGradient>
         </defs>
         <path
           d="M680 -20 C 900 40, 1080 180, 1460 110 L 1460 -20 Z"
-          fill="url(#amberWaveTopRight)"
+          fill="url(#purpleWaveTopRight)"
         />
         <path
           d="M840 -10 C 1020 90, 1180 260, 1460 220 L 1460 -10 Z"
-          fill="#F2C879"
-          fillOpacity="0.14"
+          fill="#EEEAFF"
+          fillOpacity="0.55"
         />
         <path
           d="M-40 315 C 240 235, 520 360, 860 285 C 1140 225, 1300 310, 1480 215 L 1480 520 L -40 520 Z"
-          fill="url(#amberWaveBottom)"
+          fill="url(#purpleWaveBottom)"
         />
         <path
           d="M-40 465 C 260 405, 620 500, 980 445 C 1220 408, 1360 465, 1480 420"
-          stroke="#F4A900"
-          strokeOpacity="0.28"
+          stroke="#4B2A92"
+          strokeOpacity="0.22"
           strokeWidth="1.2"
         />
       </svg>
@@ -172,21 +172,21 @@ export default function PricingSection() {
         {/* Top Hero Split — aligned identically to the Industry Filter Bar width */}
         <div className="max-w-[1040px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-6 items-center">
           <div className="lg:col-span-6 flex flex-col items-start text-left">
-            <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#FDF4DC] border border-[#F2C879] shadow-sm font-body text-[10.5px] sm:text-[11px] font-bold tracking-[0.12em] uppercase text-[#0A0A0A]">
-              <Layers className="w-3.5 h-3.5 text-[#D99500]" />
+            <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#EEEAFF] border border-[#DDD6F8] shadow-sm font-body text-[10.5px] sm:text-[11px] font-bold tracking-[0.12em] uppercase text-[#211A31]">
+              <Layers className="w-3.5 h-3.5 text-[#4B2A92]" />
               Pricing Plans
             </span>
 
-            <h2 className="mt-3.5 font-serif text-3xl sm:text-[42px] lg:text-[46px] font-bold tracking-tight leading-[1.12] text-[#0A0A0A]">
+            <h2 className="mt-3.5 font-serif text-3xl sm:text-[42px] lg:text-[46px] font-bold tracking-tight leading-[1.12] text-[#211A31]">
               Start lean.{' '}
-              <span className="italic font-bold text-[#D99500]">Grow</span>
+              <span className="italic font-bold text-[#32136F]">Grow</span>
               <br />
               when you&apos;re{' '}
               <span className="relative inline-block">
                 ready.
                 <svg
                   viewBox="0 0 150 12"
-                  className="absolute left-0 -bottom-1 w-full h-2.5 text-[#F4A900]"
+                  className="absolute left-0 -bottom-1 w-full h-2.5 text-[#4B2A92]"
                   fill="none"
                   preserveAspectRatio="none"
                   aria-hidden="true"
@@ -201,26 +201,26 @@ export default function PricingSection() {
               </span>
             </h2>
 
-            <p className="mt-3 font-body text-xs sm:text-[14px] leading-relaxed text-[#4B4B48] max-w-md">
+            <p className="mt-3 font-body text-xs sm:text-[14px] leading-relaxed text-[#746D7E] max-w-md">
               Flexible plans designed for teams of every size.
               <br />
               Pick what fits today, scale anytime.
             </p>
 
             {/* 3 Trust Features */}
-            <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-[11.5px] font-semibold text-[#0A0A0A]">
+            <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-[11.5px] font-semibold text-[#211A31]">
               <span className="inline-flex items-center gap-1.5">
-                <Zap className="w-3.5 h-3.5 text-[#D99500]" />
+                <Zap className="w-3.5 h-3.5 text-[#4B2A92]" />
                 Quick Setup
               </span>
-              <span className="hidden sm:inline-block w-px h-3.5 bg-[#D6D0C4]" aria-hidden="true" />
+              <span className="hidden sm:inline-block w-px h-3.5 bg-[#DDD6F8]" aria-hidden="true" />
               <span className="inline-flex items-center gap-1.5">
-                <ShieldCheck className="w-3.5 h-3.5 text-[#D99500]" />
+                <ShieldCheck className="w-3.5 h-3.5 text-[#4B2A92]" />
                 Secure &amp; Reliable
               </span>
-              <span className="hidden sm:inline-block w-px h-3.5 bg-[#D6D0C4]" aria-hidden="true" />
+              <span className="hidden sm:inline-block w-px h-3.5 bg-[#DDD6F8]" aria-hidden="true" />
               <span className="inline-flex items-center gap-1.5">
-                <Headset className="w-3.5 h-3.5 text-[#D99500]" />
+                <Headset className="w-3.5 h-3.5 text-[#4B2A92]" />
                 Dedicated Support
               </span>
             </div>
@@ -232,7 +232,7 @@ export default function PricingSection() {
         </div>
 
         {/* Interactive Industry Filter Bar */}
-        <div className="mt-3 sm:mt-4 max-w-[1040px] mx-auto rounded-2xl lg:rounded-full bg-white border border-[#E6E2D8] shadow-[0_14px_34px_-12px_rgba(10,10,10,0.08)] p-1.5 flex flex-wrap lg:flex-nowrap items-center justify-center lg:justify-between gap-1">
+        <div className="mt-3 sm:mt-4 max-w-[1040px] mx-auto rounded-2xl lg:rounded-full bg-white border border-[#EEEAFF] shadow-[0_14px_34px_-12px_rgba(33,26,49,0.08)] p-1.5 flex flex-wrap lg:flex-nowrap items-center justify-center lg:justify-between gap-1">
           {INDUSTRY_TABS.map(({ id, label, Icon }, idx) => {
             const isActive = selectedIndustry === id;
             return (
@@ -241,13 +241,13 @@ export default function PricingSection() {
                   type="button"
                   onClick={() => setSelectedIndustry(id)}
                   className={`w-full inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-full font-body text-xs font-bold transition-all duration-200 whitespace-nowrap ${isActive
-                    ? 'bg-gradient-to-r from-[#F4A900] to-[#D99500] text-[#0A0A0A] shadow-[0_6px_16px_-4px_rgba(244,169,0,0.5)]'
-                    : 'text-[#4B4B48] hover:bg-[#FAF8F2] hover:text-[#0A0A0A]'
+                    ? 'bg-gradient-to-r from-[#32136F] to-[#4B2A92] text-white shadow-[0_6px_16px_-4px_rgba(50,19,111,0.45)]'
+                    : 'text-[#746D7E] hover:bg-[#F6F3FF] hover:text-[#211A31]'
                     }`}
                 >
                   {Icon && (
                     <Icon
-                      className={`w-3.5 h-3.5 shrink-0 ${isActive ? 'text-[#0A0A0A]' : 'text-[#D99500]'
+                      className={`w-3.5 h-3.5 shrink-0 ${isActive ? 'text-[#EEEAFF]' : 'text-[#4B2A92]'
                         }`}
                     />
                   )}
@@ -255,7 +255,7 @@ export default function PricingSection() {
                 </button>
                 {idx < INDUSTRY_TABS.length - 1 && !isActive && (
                   <span
-                    className="hidden lg:block w-px h-4 bg-[#E6E2D8] shrink-0 ml-1"
+                    className="hidden lg:block w-px h-4 bg-[#EEEAFF] shrink-0 ml-1"
                     aria-hidden="true"
                   />
                 )}
@@ -266,13 +266,13 @@ export default function PricingSection() {
 
         {/* Monthly / Yearly Toggle */}
         <div className="mt-3 flex justify-center">
-          <div className="inline-flex items-center gap-1 p-1 rounded-full bg-white border border-[#E6E2D8] shadow-sm">
+          <div className="inline-flex items-center gap-1 p-1 rounded-full bg-white border border-[#EEEAFF] shadow-sm">
             <button
               type="button"
               onClick={() => setBilling('monthly')}
               className={`px-5 py-1.5 rounded-full font-body text-xs font-bold transition-all duration-200 ${!isYearly
-                ? 'bg-[#0A0A0A] text-[#F4A900] shadow-sm'
-                : 'text-[#4B4B48] hover:text-[#0A0A0A]'
+                ? 'bg-[#32136F] text-white shadow-sm'
+                : 'text-[#746D7E] hover:text-[#211A31]'
                 }`}
             >
               Monthly
@@ -281,15 +281,15 @@ export default function PricingSection() {
               type="button"
               onClick={() => setBilling('yearly')}
               className={`inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full font-body text-xs font-bold transition-all duration-200 ${isYearly
-                ? 'bg-[#0A0A0A] text-[#F4A900] shadow-sm'
-                : 'text-[#4B4B48] hover:text-[#0A0A0A]'
+                ? 'bg-[#32136F] text-white shadow-sm'
+                : 'text-[#746D7E] hover:text-[#211A31]'
                 }`}
             >
               <span>Yearly</span>
               <span
                 className={`px-2 py-0.5 rounded-full text-[10px] font-bold transition-colors ${isYearly
-                  ? 'bg-[#F4A900] text-[#0A0A0A]'
-                  : 'bg-[#FDF4DC] text-[#0A0A0A]'
+                  ? 'bg-[#4B2A92] text-white'
+                  : 'bg-[#EEEAFF] text-[#32136F]'
                   }`}
               >
                 save 20%
@@ -336,59 +336,59 @@ export default function PricingSection() {
                   }`}
               >
                 <article
-                  className={`group relative h-full rounded-[22px] p-5 flex flex-col transition-all duration-200 hover:-translate-y-1.5 bg-white text-[#0A0A0A] ${popular
-                    ? 'border-2 border-[#0A0A0A] ring-2 ring-[#F4A900]/65 shadow-[0_24px_48px_-12px_rgba(10,10,10,0.18)]'
-                    : 'border border-[#E6E2D8] shadow-[0_14px_34px_-12px_rgba(10,10,10,0.08)] hover:border-[#E8B94F] hover:shadow-[0_22px_44px_-12px_rgba(244,169,0,0.2)]'
+                  className={`group relative h-full rounded-[22px] p-5 flex flex-col transition-all duration-200 hover:-translate-y-1.5 bg-white text-[#211A31] ${popular
+                    ? 'border-2 border-[#32136F] ring-2 ring-[#4B2A92]/30 shadow-[0_24px_48px_-12px_rgba(50,19,111,0.18)]'
+                    : 'border border-[#EEEAFF] shadow-[0_14px_34px_-12px_rgba(33,26,49,0.08)] hover:border-[#4B2A92] hover:shadow-[0_22px_44px_-12px_rgba(50,19,111,0.16)]'
                     }`}
                 >
                   {/* Floating Popular Crown Badge */}
                   {badge && (
                     <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 z-20">
-                      <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#F4A900] border border-[#0A0A0A]/20 text-[#0A0A0A] font-body text-[9.5px] font-bold tracking-[0.08em] uppercase shadow-md whitespace-nowrap">
-                        <Crown className="w-3 h-3 text-[#0A0A0A] fill-[#0A0A0A]" />
+                      <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#32136F] border border-[#4B2A92]/40 text-white font-body text-[9.5px] font-bold tracking-[0.08em] uppercase shadow-md whitespace-nowrap">
+                        <Crown className="w-3 h-3 text-[#EEEAFF] fill-[#EEEAFF]" />
                         {badge}
                       </span>
                     </div>
                   )}
 
                   <div className="relative z-10 flex flex-col flex-1">
-                    <span className="font-body text-[10px] font-bold tracking-[0.09em] uppercase text-[#D99500]">
+                    <span className="font-body text-[10px] font-bold tracking-[0.09em] uppercase text-[#4B2A92]">
                       {eyebrow}
                     </span>
-                    <h3 className="mt-1 font-display text-[19px] font-bold tracking-tight leading-snug text-[#0A0A0A]">
+                    <h3 className="mt-1 font-display text-[19px] font-bold tracking-tight leading-snug text-[#211A31]">
                       {name}
                     </h3>
-                    <p className="mt-1.5 font-body text-[11.5px] leading-relaxed min-h-[34px] text-[#4B4B48]">
+                    <p className="mt-1.5 font-body text-[11.5px] leading-relaxed min-h-[34px] text-[#746D7E]">
                       {desc}
                     </p>
 
                     {/* Price + Meta */}
                     <div className="mt-4">
                       <div className="flex items-baseline gap-1.5">
-                        <span className="font-display text-[30px] sm:text-[32px] font-extrabold tracking-tight tabular-nums leading-none text-[#0A0A0A]">
+                        <span className="font-display text-[30px] sm:text-[32px] font-extrabold tracking-tight tabular-nums leading-none text-[#211A31]">
                           {computedPrice}
                         </span>
                         {activeAmount != null && (
-                          <span className="font-body text-xs font-medium text-[#4B4B48]">
+                          <span className="font-body text-xs font-medium text-[#746D7E]">
                             {periodLabel}
                           </span>
                         )}
                       </div>
-                      <p className="mt-1 font-body text-[10.5px] font-medium text-[#4B4B48]">
+                      <p className="mt-1 font-body text-[10.5px] font-medium text-[#746D7E]">
                         {meta}
                       </p>
                       {(yearlyNote || subMeta) && (
-                        <p className="mt-1.5 font-body text-[10.5px] text-[#6B6B66]">
+                        <p className="mt-1.5 font-body text-[10.5px] text-[#746D7E]">
                           {yearlyNote || subMeta}
                         </p>
                       )}
                     </div>
 
-                    {/* Electric Yellow CTA Button */}
+                    {/* Deep Purple CTA Button */}
                     <div className="mt-4">
                       <a
                         href="#contact"
-                        className="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-full font-body text-xs font-bold bg-[#F4A900] text-[#0A0A0A] shadow-[0_8px_18px_-6px_rgba(244,169,0,0.45)] transition-all duration-200 hover:bg-[#E8B94F] hover:scale-[1.02]"
+                        className="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-full font-body text-xs font-bold bg-[#32136F] text-white shadow-[0_8px_18px_-6px_rgba(50,19,111,0.45)] transition-all duration-200 hover:bg-[#4B2A92] hover:scale-[1.02]"
                       >
                         <span>{cta}</span>
                         <ArrowUpRight className="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -396,16 +396,16 @@ export default function PricingSection() {
                     </div>
 
                     {/* Divider */}
-                    <div className="my-4 h-px w-full bg-[#ECE8DE]" />
+                    <div className="my-4 h-px w-full bg-[#EEEAFF]" />
 
                     {/* Feature Checklist */}
                     <ul className="flex flex-col gap-2">
                       {features.map((feat) => (
                         <li
                           key={feat}
-                          className="flex items-start gap-2 font-body text-[11.5px] leading-snug text-[#0A0A0A]"
+                          className="flex items-start gap-2 font-body text-[11.5px] leading-snug text-[#211A31]"
                         >
-                          <Check className="w-3.5 h-3.5 shrink-0 mt-0.5 text-[#F4A900]" strokeWidth={2.8} />
+                          <Check className="w-3.5 h-3.5 shrink-0 mt-0.5 text-[#4B2A92]" strokeWidth={2.8} />
                           <span>{feat}</span>
                         </li>
                       ))}
@@ -423,18 +423,18 @@ export default function PricingSection() {
             {industryConfig.isRoute ? (
               <Link
                 to={industryConfig.footerHref}
-                className="inline-flex items-center gap-1.5 font-body text-xs font-bold text-[#0A0A0A] hover:text-[#D99500] transition-colors"
+                className="inline-flex items-center gap-1.5 font-body text-xs font-bold text-[#32136F] hover:text-[#4B2A92] transition-colors"
               >
                 <span>{industryConfig.footerLabel}</span>
-                <ArrowUpRight className="w-3.5 h-3.5 text-[#D99500]" />
+                <ArrowUpRight className="w-3.5 h-3.5 text-[#4B2A92]" />
               </Link>
             ) : (
               <a
                 href={industryConfig.footerHref}
-                className="inline-flex items-center gap-1.5 font-body text-xs font-bold text-[#0A0A0A] hover:text-[#D99500] transition-colors"
+                className="inline-flex items-center gap-1.5 font-body text-xs font-bold text-[#32136F] hover:text-[#4B2A92] transition-colors"
               >
                 <span>{industryConfig.footerLabel}</span>
-                <ArrowUpRight className="w-3.5 h-3.5 text-[#D99500]" />
+                <ArrowUpRight className="w-3.5 h-3.5 text-[#4B2A92]" />
               </a>
             )}
           </div>

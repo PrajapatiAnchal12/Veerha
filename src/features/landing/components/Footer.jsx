@@ -40,7 +40,7 @@ const FOOTER_COLUMNS = [
 
 function SocialLinks() {
   const pillClass =
-    'w-8 h-8 rounded-full border border-[#E8B94F]/45 bg-[#171717] text-[#FAF8F2] flex items-center justify-center transition-all duration-200 hover:bg-[#F4A900] hover:text-[#0A0A0A] hover:border-[#F4A900] hover:-translate-y-0.5';
+    'w-8 h-8 rounded-full border border-[#4B2A92] bg-[#2B2242] text-[#FFFDFB] flex items-center justify-center transition-all duration-200 hover:bg-[#32136F] hover:text-white hover:border-[#EEEAFF] hover:-translate-y-0.5';
 
   return (
     <div className="flex items-center gap-2.5 pt-1">
@@ -80,18 +80,18 @@ export default function Footer() {
   }
 
   return (
-    <footer className="relative w-full overflow-hidden bg-[#0A0A0A] text-[#FAF8F2] border-t border-[#2A2A2A]">
+    <footer className="relative w-full overflow-hidden bg-[#211A31] text-[#FFFDFB] border-t border-[#382D54]">
       <div className="relative z-10 max-w-[1260px] mx-auto px-4 sm:px-6 lg:px-10 pt-10 sm:pt-12 pb-6">
         {/* Top Row */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 pb-8">
           <div className="lg:col-span-4 flex flex-col gap-3 lg:border-r lg:border-white/15 lg:pr-8">
             <a href="#top" className="inline-block w-fit">
-              <span className="font-display text-2xl font-extrabold tracking-tight text-[#FAF8F2]">
+              <span className="font-display text-2xl font-extrabold tracking-tight text-[#FFFDFB]">
                 VEERHA
               </span>
               <svg
                 viewBox="0 0 120 10"
-                className="w-28 h-2 text-[#F4A900] -mt-0.5"
+                className="w-28 h-2 text-[#EEEAFF] -mt-0.5"
                 fill="none"
                 aria-hidden="true"
               >
@@ -104,7 +104,7 @@ export default function Footer() {
               </svg>
             </a>
 
-            <p className="font-body text-xs leading-relaxed text-[#CFCBC2] max-w-xs">
+            <p className="font-body text-xs leading-relaxed text-[#D7D0E8] max-w-xs">
               Your connected AI workforce. Bring customer conversations, lead management and
               marketing workflows together in one intelligent platform.
             </p>
@@ -115,17 +115,17 @@ export default function Footer() {
           <div className="lg:col-span-8 grid grid-cols-2 sm:grid-cols-4 gap-6 sm:gap-8">
             {FOOTER_COLUMNS.map((col) => (
               <div key={col.title} className="flex flex-col">
-                <span className="font-display text-xs sm:text-[13px] font-bold text-[#FAF8F2]">
+                <span className="font-display text-xs sm:text-[13px] font-bold text-[#FFFDFB]">
                   {col.title}
                 </span>
-                <span className="w-6 h-0.5 rounded-full bg-[#F4A900] mt-1.5 mb-3" aria-hidden="true" />
+                <span className="w-6 h-0.5 rounded-full bg-[#4B2A92] mt-1.5 mb-3" aria-hidden="true" />
                 <div className="flex flex-col gap-2">
                   {col.links.map((link) =>
                     link.href.startsWith('/') ? (
                       <Link
                         key={link.label}
                         to={link.href}
-                        className="font-body text-xs text-[#CFCBC2] hover:text-[#F4A900] hover:translate-x-0.5 transition-all duration-200"
+                        className="font-body text-xs text-[#D7D0E8] hover:text-[#EEEAFF] hover:translate-x-0.5 transition-all duration-200"
                       >
                         {link.label}
                       </Link>
@@ -133,7 +133,7 @@ export default function Footer() {
                       <a
                         key={link.label}
                         href={link.href}
-                        className="font-body text-xs text-[#CFCBC2] hover:text-[#F4A900] hover:translate-x-0.5 transition-all duration-200"
+                        className="font-body text-xs text-[#D7D0E8] hover:text-[#EEEAFF] hover:translate-x-0.5 transition-all duration-200"
                       >
                         {link.label}
                       </a>
@@ -146,17 +146,17 @@ export default function Footer() {
         </div>
 
         {/* Middle Newsletter Bar */}
-        <div className="rounded-2xl bg-[#151515] border border-[#2B2B2B] px-4 sm:px-6 py-4 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+        <div className="rounded-2xl bg-[#2B2242] border border-[#3D3259] px-4 sm:px-6 py-4 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
           <div className="flex items-center gap-3.5">
-            <span className="w-11 h-11 rounded-xl bg-[#F4A900]/15 border border-[#F4A900]/40 text-[#F4A900] flex items-center justify-center shrink-0">
+            <span className="w-11 h-11 rounded-xl bg-[#32136F] border border-[#4B2A92] text-[#EEEAFF] flex items-center justify-center shrink-0">
               <Mail className="w-5 h-5" />
             </span>
             <span className="hidden sm:block w-px h-9 bg-white/15 shrink-0" aria-hidden="true" />
             <div className="flex flex-col">
-              <span className="font-display text-sm sm:text-[16px] font-bold text-[#FAF8F2]">
+              <span className="font-display text-sm sm:text-[16px] font-bold text-[#FFFDFB]">
                 Get practical AI insights
               </span>
-              <span className="font-body text-xs text-[#CFCBC2]">
+              <span className="font-body text-xs text-[#D7D0E8]">
                 Product updates, automation ideas and useful guides for growing businesses.
               </span>
             </div>
@@ -165,19 +165,19 @@ export default function Footer() {
           <form onSubmit={handleSubscribe} className="flex flex-wrap sm:flex-nowrap items-center gap-2.5">
             <div className="relative flex-1 sm:flex-initial">
               <Mail
-                className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-[#D99500]"
+                className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-[#4B2A92]"
                 aria-hidden="true"
               />
               <input
                 type="email"
                 required
                 placeholder="Your work email"
-                className="w-full sm:w-64 pl-10 pr-4 py-2 rounded-full bg-white border border-[#E6E2D8] font-body text-xs text-[#0A0A0A] placeholder:text-[#7A7974] focus:border-[#F4A900] focus:ring-1 focus:ring-[#F4A900] transition-colors"
+                className="w-full sm:w-64 pl-10 pr-4 py-2 rounded-full bg-white border border-[#EEEAFF] font-body text-xs text-[#211A31] placeholder:text-[#746D7E] focus:border-[#4B2A92] focus:ring-1 focus:ring-[#4B2A92] transition-colors"
               />
             </div>
             <button
               type="submit"
-              className="inline-flex items-center justify-center gap-1.5 px-6 py-2 rounded-full bg-[#F4A900] text-[#0A0A0A] font-body text-xs font-bold shadow-[0_8px_20px_-6px_rgba(244,169,0,0.45)] hover:bg-[#E8B94F] hover:-translate-y-0.5 transition-all duration-200 shrink-0"
+              className="inline-flex items-center justify-center gap-1.5 px-6 py-2 rounded-full bg-[#32136F] text-white font-body text-xs font-bold shadow-[0_8px_20px_-6px_rgba(50,19,111,0.55)] hover:bg-[#4B2A92] hover:-translate-y-0.5 transition-all duration-200 shrink-0"
             >
               {subscribed ? (
                 <>
@@ -192,11 +192,11 @@ export default function Footer() {
         </div>
 
         {/* Bottom Copyright Bar */}
-        <div className="mt-6 pt-4 border-t border-white/15 flex flex-col sm:flex-row items-center justify-between gap-2 font-body text-[11px] text-[#CFCBC2]">
+        <div className="mt-6 pt-4 border-t border-white/15 flex flex-col sm:flex-row items-center justify-between gap-2 font-body text-[11px] text-[#D7D0E8]">
           <span>© 2025 Catabatic Technology Private Limited. All rights reserved.</span>
           <a
             href="#top"
-            className="inline-flex items-center gap-1 font-bold text-[#F4A900] hover:text-[#F2C879] transition-colors"
+            className="inline-flex items-center gap-1 font-bold text-[#EEEAFF] hover:text-white transition-colors"
           >
             <span>VEERHA.COM</span>
             <ArrowUpRight className="w-3.5 h-3.5" />

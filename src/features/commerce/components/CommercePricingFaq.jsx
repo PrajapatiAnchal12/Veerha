@@ -307,53 +307,53 @@ export default function CommercePricingFaq() {
       <section
         ref={pricingRef}
         id="commerce-pricing"
-        className="relative w-full overflow-hidden bg-[#F5F1E8] border-b border-[#E6E2D8] py-16 sm:py-20"
+        className="relative w-full overflow-hidden bg-[#F6F3FF] border-b border-[#EEEAFF] py-16 sm:py-20"
       >
-        {/* Subtle decorative amber wave matching Home Pricing */}
+        {/* Subtle decorative lavender & deep purple wave matching Home Pricing */}
         <svg
           viewBox="0 0 1440 520"
           preserveAspectRatio="none"
-          className="pointer-events-none absolute inset-0 w-full h-full opacity-45"
+          className="pointer-events-none absolute inset-0 w-full h-full opacity-55"
           fill="none"
           aria-hidden="true"
         >
           <path
             d="M-40 310 C 260 220, 480 340, 820 265 C 1120 200, 1280 280, 1480 185 L 1480 520 L -40 520 Z"
-            fill="#FDF4DC"
-            fillOpacity="0.45"
+            fill="#EEEAFF"
+            fillOpacity="0.65"
           />
           <path
             d="M-40 475 C 280 420, 620 515, 980 455 C 1220 415, 1360 475, 1480 430"
-            stroke="#F4A900"
-            strokeOpacity="0.3"
+            stroke="#4B2A92"
+            strokeOpacity="0.22"
             strokeWidth="1.4"
           />
         </svg>
 
         <div className="relative z-10 max-w-6xl w-full mx-auto px-6 flex flex-col gap-10">
           <div className="flex flex-col items-center text-center gap-3">
-            <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#FDF4DC] border border-[#F2C879] shadow-sm font-body text-[10.5px] sm:text-[11px] font-bold tracking-[0.12em] uppercase text-[#0A0A0A]">
-              <Layers className="w-3.5 h-3.5 text-[#D99500]" />
+            <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#EEEAFF] border border-[#DDD6F8] shadow-sm font-body text-[10.5px] sm:text-[11px] font-bold tracking-[0.12em] uppercase text-[#211A31]">
+              <Layers className="w-3.5 h-3.5 text-[#4B2A92]" />
               FLEXIBLE COMMERCE PRICING
             </span>
-            <h2 className="font-serif text-3xl sm:text-[42px] font-bold tracking-tight leading-[1.12] text-[#0A0A0A]">
+            <h2 className="font-serif text-3xl sm:text-[42px] font-bold tracking-tight leading-[1.12] text-[#211A31]">
               Choose your core. Add the{' '}
-              <span className="italic text-[#D99500]">modules you need.</span>
+              <span className="italic text-[#32136F]">modules you need.</span>
             </h2>
-            <p className="font-body text-xs sm:text-sm text-[#4B4B48] max-w-xl leading-relaxed">
+            <p className="font-body text-xs sm:text-sm text-[#746D7E] max-w-xl leading-relaxed">
               Start with the VEERHA core platform, then add commerce operations, automation and
               integrations as your business grows.
             </p>
 
             {/* Monthly / Yearly Toggle matching Home PricingSection */}
-            <div className="mt-2 inline-flex items-center gap-1 p-1 rounded-full bg-white border border-[#E6E2D8] shadow-sm">
+            <div className="mt-2 inline-flex items-center gap-1 p-1 rounded-full bg-white border border-[#EEEAFF] shadow-sm">
               <button
                 type="button"
                 onClick={() => setBilling('monthly')}
                 className={`px-5 py-1.5 rounded-full font-body text-xs font-bold transition-all duration-200 ${
                   !isYearly
-                    ? 'bg-[#0A0A0A] text-[#F4A900] shadow-sm'
-                    : 'text-[#4B4B48] hover:text-[#0A0A0A]'
+                    ? 'bg-[#32136F] text-white shadow-sm'
+                    : 'text-[#746D7E] hover:text-[#211A31]'
                 }`}
               >
                 Monthly
@@ -363,16 +363,16 @@ export default function CommercePricingFaq() {
                 onClick={() => setBilling('yearly')}
                 className={`inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full font-body text-xs font-bold transition-all duration-200 ${
                   isYearly
-                    ? 'bg-[#0A0A0A] text-[#F4A900] shadow-sm'
-                    : 'text-[#4B4B48] hover:text-[#0A0A0A]'
+                    ? 'bg-[#32136F] text-white shadow-sm'
+                    : 'text-[#746D7E] hover:text-[#211A31]'
                 }`}
               >
                 <span>Yearly</span>
                 <span
                   className={`px-2 py-0.5 rounded-full text-[10px] font-bold transition-colors ${
                     isYearly
-                      ? 'bg-[#F4A900] text-[#0A0A0A]'
-                      : 'bg-[#FDF4DC] text-[#0A0A0A]'
+                      ? 'bg-[#4B2A92] text-white'
+                      : 'bg-[#EEEAFF] text-[#32136F]'
                   }`}
                 >
                   save 20%
@@ -381,7 +381,7 @@ export default function CommercePricingFaq() {
             </div>
           </div>
 
-          {/* 3 Pricing Tiers — Exact Home Page E-commerce Packages & Card UI */}
+          {/* 3 Pricing Tiers */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5 items-stretch max-w-5xl mx-auto w-full pt-2">
             {COMMERCE_PLANS.map((plan, index) => {
               const {
@@ -420,60 +420,60 @@ export default function CommercePricingFaq() {
                   }`}
                 >
                   <article
-                    className={`group relative h-full rounded-[22px] p-5 sm:p-6 flex flex-col transition-all duration-200 hover:-translate-y-1.5 bg-white text-[#0A0A0A] ${
+                    className={`group relative h-full rounded-[22px] p-5 sm:p-6 flex flex-col transition-all duration-200 hover:-translate-y-1.5 bg-white text-[#211A31] ${
                       popular
-                        ? 'border-2 border-[#0A0A0A] ring-2 ring-[#F4A900]/65 shadow-[0_24px_48px_-12px_rgba(10,10,10,0.18)]'
-                        : 'border border-[#E6E2D8] shadow-[0_14px_34px_-12px_rgba(10,10,10,0.08)] hover:border-[#E8B94F] hover:shadow-[0_22px_44px_-12px_rgba(244,169,0,0.2)]'
+                        ? 'border-2 border-[#32136F] ring-2 ring-[#4B2A92]/30 shadow-[0_24px_48px_-12px_rgba(50,19,111,0.18)]'
+                        : 'border border-[#EEEAFF] shadow-[0_14px_34px_-12px_rgba(33,26,49,0.08)] hover:border-[#4B2A92] hover:shadow-[0_22px_44px_-12px_rgba(50,19,111,0.16)]'
                     }`}
                   >
                     {/* Floating Popular Crown Badge */}
                     {badge && (
                       <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 z-20">
-                        <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#F4A900] border border-[#0A0A0A]/20 text-[#0A0A0A] font-body text-[9.5px] font-bold tracking-[0.08em] uppercase shadow-md whitespace-nowrap">
-                          <Crown className="w-3 h-3 text-[#0A0A0A] fill-[#0A0A0A]" />
+                        <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#32136F] border border-[#4B2A92]/40 text-white font-body text-[9.5px] font-bold tracking-[0.08em] uppercase shadow-md whitespace-nowrap">
+                          <Crown className="w-3 h-3 text-[#EEEAFF] fill-[#EEEAFF]" />
                           {badge}
                         </span>
                       </div>
                     )}
 
                     <div className="relative z-10 flex flex-col flex-1">
-                      <span className="font-body text-[10px] font-bold tracking-[0.09em] uppercase text-[#D99500]">
+                      <span className="font-body text-[10px] font-bold tracking-[0.09em] uppercase text-[#4B2A92]">
                         {eyebrow}
                       </span>
-                      <h3 className="mt-1 font-display text-[19px] font-bold tracking-tight leading-snug text-[#0A0A0A]">
+                      <h3 className="mt-1 font-display text-[19px] font-bold tracking-tight leading-snug text-[#211A31]">
                         {name}
                       </h3>
-                      <p className="mt-1.5 font-body text-[11.5px] leading-relaxed min-h-[34px] text-[#4B4B48]">
+                      <p className="mt-1.5 font-body text-[11.5px] leading-relaxed min-h-[34px] text-[#746D7E]">
                         {desc}
                       </p>
 
                       {/* Price + Meta */}
                       <div className="mt-4">
                         <div className="flex items-baseline gap-1.5">
-                          <span className="font-display text-[30px] sm:text-[32px] font-extrabold tracking-tight tabular-nums leading-none text-[#0A0A0A]">
+                          <span className="font-display text-[30px] sm:text-[32px] font-extrabold tracking-tight tabular-nums leading-none text-[#211A31]">
                             {computedPrice}
                           </span>
                           {activeAmount != null && (
-                            <span className="font-body text-xs font-medium text-[#4B4B48]">
+                            <span className="font-body text-xs font-medium text-[#746D7E]">
                               {periodLabel}
                             </span>
                           )}
                         </div>
-                        <p className="mt-1 font-body text-[10.5px] font-medium text-[#4B4B48]">
+                        <p className="mt-1 font-body text-[10.5px] font-medium text-[#746D7E]">
                           {meta}
                         </p>
                         {(yearlyNote || subMeta) && (
-                          <p className="mt-1.5 font-body text-[10.5px] text-[#6B6B66]">
+                          <p className="mt-1.5 font-body text-[10.5px] text-[#746D7E]">
                             {yearlyNote || subMeta}
                           </p>
                         )}
                       </div>
 
-                      {/* Warm Amber CTA Button */}
+                      {/* Deep Purple CTA Button */}
                       <div className="mt-4">
                         <a
                           href="/#contact"
-                          className="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-full font-body text-xs font-bold bg-[#F4A900] text-[#0A0A0A] shadow-[0_8px_18px_-6px_rgba(244,169,0,0.45)] transition-all duration-200 hover:bg-[#E8B94F] hover:scale-[1.02]"
+                          className="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-full font-body text-xs font-bold bg-[#32136F] text-white shadow-[0_8px_18px_-6px_rgba(50,19,111,0.45)] transition-all duration-200 hover:bg-[#4B2A92] hover:scale-[1.02]"
                         >
                           <span>{cta}</span>
                           <ArrowUpRight className="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -481,17 +481,17 @@ export default function CommercePricingFaq() {
                       </div>
 
                       {/* Divider */}
-                      <div className="my-4 h-px w-full bg-[#ECE8DE]" />
+                      <div className="my-4 h-px w-full bg-[#EEEAFF]" />
 
                       {/* Feature Checklist */}
                       <ul className="flex flex-col gap-2">
                         {features.map((feat) => (
                           <li
                             key={feat}
-                            className="flex items-start gap-2 font-body text-[11.5px] leading-snug text-[#0A0A0A]"
+                            className="flex items-start gap-2 font-body text-[11.5px] leading-snug text-[#211A31]"
                           >
                             <Check
-                              className="w-3.5 h-3.5 shrink-0 mt-0.5 text-[#F4A900]"
+                              className="w-3.5 h-3.5 shrink-0 mt-0.5 text-[#4B2A92]"
                               strokeWidth={2.8}
                             />
                             <span>{feat}</span>
@@ -505,51 +505,51 @@ export default function CommercePricingFaq() {
             })}
           </div>
 
-          {/* Optional Add-ons — Exact Reference Layout & Interactive Module Picker */}
+          {/* Optional Add-ons — Interactive Module Picker */}
           <div className="pt-4 flex flex-col gap-6">
             {/* Top Split Header with Puzzle Visual & Selected Modules Counter */}
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-5">
               <div className="flex flex-col items-start text-left">
                 <div className="inline-flex items-center gap-3">
-                  <span className="w-8 sm:w-10 h-px bg-[#D99500]/75" aria-hidden="true" />
-                  <span className="font-body text-[10.5px] sm:text-[11px] font-bold tracking-[0.14em] uppercase text-[#0A0A0A]">
+                  <span className="w-8 sm:w-10 h-px bg-[#4B2A92]/60" aria-hidden="true" />
+                  <span className="font-body text-[10.5px] sm:text-[11px] font-bold tracking-[0.14em] uppercase text-[#211A31]">
                     PICK MODULES INDIVIDUALLY
                   </span>
-                  <span className="w-8 sm:w-10 h-px bg-[#D99500]/75" aria-hidden="true" />
+                  <span className="w-8 sm:w-10 h-px bg-[#4B2A92]/60" aria-hidden="true" />
                 </div>
 
-                <h3 className="mt-2 font-serif text-3xl sm:text-[40px] font-bold tracking-tight leading-[1.1] text-[#0A0A0A]">
-                  Optional <span className="text-[#D99500]">Add-ons</span>
+                <h3 className="mt-2 font-serif text-3xl sm:text-[40px] font-bold tracking-tight leading-[1.1] text-[#211A31]">
+                  Optional <span className="text-[#32136F]">Add-ons</span>
                 </h3>
-                <p className="mt-1.5 font-body text-xs sm:text-[13.5px] text-[#4B4B48]">
+                <p className="mt-1.5 font-body text-xs sm:text-[13.5px] text-[#746D7E]">
                   Extend your VEERHA plan with the modules your business needs.
                 </p>
               </div>
 
               <div className="flex items-center justify-between md:justify-end gap-5">
-                {/* Animated Warm Amber Puzzle Graphic */}
+                {/* Animated Purple & Lavender Puzzle Graphic */}
                 <svg
                   viewBox="0 0 110 74"
                   className="hidden sm:block w-24 h-16 shrink-0"
                   fill="none"
                   aria-hidden="true"
                 >
-                  <ellipse cx="52" cy="40" rx="46" ry="28" fill="#FDF4DC" />
-                  {/* Left & bottom ivory puzzle base pieces */}
-                  <rect x="20" y="18" width="24" height="22" rx="4" fill="#FFFFFF" stroke="#E6E2D8" strokeWidth="1.5" />
-                  <rect x="20" y="40" width="24" height="22" rx="4" fill="#FFFFFF" stroke="#E6E2D8" strokeWidth="1.5" />
-                  <rect x="44" y="40" width="24" height="22" rx="4" fill="#FAF6EC" stroke="#E6E2D8" strokeWidth="1.5" />
-                  {/* Floating Golden Amber puzzle piece snapping in */}
+                  <ellipse cx="52" cy="40" rx="46" ry="28" fill="#EEEAFF" />
+                  {/* Left & bottom white puzzle base pieces */}
+                  <rect x="20" y="18" width="24" height="22" rx="4" fill="#FFFFFF" stroke="#DDD6F8" strokeWidth="1.5" />
+                  <rect x="20" y="40" width="24" height="22" rx="4" fill="#FFFFFF" stroke="#DDD6F8" strokeWidth="1.5" />
+                  <rect x="44" y="40" width="24" height="22" rx="4" fill="#F6F3FF" stroke="#DDD6F8" strokeWidth="1.5" />
+                  {/* Floating Deep Purple puzzle piece snapping in */}
                   <g className="animate-gif-float">
-                    <rect x="47" y="12" width="24" height="23" rx="4.5" fill="#F4A900" stroke="#D99500" strokeWidth="1.5" />
-                    <circle cx="59" cy="36" r="4" fill="#F4A900" />
-                    <path d="M77 11L83 6M80 18H87M74 7V2" stroke="#D99500" strokeWidth="2" strokeLinecap="round" />
+                    <rect x="47" y="12" width="24" height="23" rx="4.5" fill="#32136F" stroke="#4B2A92" strokeWidth="1.5" />
+                    <circle cx="59" cy="36" r="4" fill="#32136F" />
+                    <path d="M77 11L83 6M80 18H87M74 7V2" stroke="#4B2A92" strokeWidth="2" strokeLinecap="round" />
                   </g>
                 </svg>
 
                 {/* Modules Selected Counter Pill */}
-                <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-white border border-[#E6E2D8] shadow-sm font-body text-xs font-bold text-[#0A0A0A]">
-                  <Layers className="w-4 h-4 text-[#D99500]" />
+                <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-white border border-[#EEEAFF] shadow-sm font-body text-xs font-bold text-[#211A31]">
+                  <Layers className="w-4 h-4 text-[#4B2A92]" />
                   <span>
                     {selectedAddons.length}{' '}
                     {selectedAddons.length === 1 ? 'module' : 'modules'} selected
@@ -559,38 +559,38 @@ export default function CommercePricingFaq() {
             </div>
 
             {/* Interactive Module Table */}
-            <div className="rounded-2xl bg-white border border-[#E6E2D8] shadow-[0_14px_34px_-14px_rgba(10,10,10,0.08)] overflow-hidden">
+            <div className="rounded-2xl bg-white border border-[#EEEAFF] shadow-[0_14px_34px_-14px_rgba(33,26,49,0.08)] overflow-hidden">
               {/* Desktop Column Headings */}
-              <div className="hidden lg:grid grid-cols-12 gap-4 px-6 py-3 bg-[#FDF6E7] border-b border-[#E6E2D8] font-body text-[10.5px] font-bold tracking-[0.12em] uppercase text-[#0A0A0A]">
+              <div className="hidden lg:grid grid-cols-12 gap-4 px-6 py-3 bg-[#EEEAFF]/80 border-b border-[#DDD6F8] font-body text-[10.5px] font-bold tracking-[0.12em] uppercase text-[#211A31]">
                 <div className="col-span-4">MODULE</div>
                 <div className="col-span-4">WHAT IT ADDS</div>
                 <div className="col-span-2">PRICE</div>
                 <div className="col-span-2 text-right pr-2">TYPE</div>
               </div>
 
-              <div className="divide-y divide-[#F0ECE1]">
+              <div className="divide-y divide-[#EEEAFF]">
                 {COMMERCE_ADDONS.map((addon) => {
                   const isAdded = selectedAddons.includes(addon.name);
                   const RowIcon = ADDON_ICONS[addon.iconKey] || Layers;
                   const isComingSoon = addon.priceAmount === 'Coming soon';
 
                   let btnStyle =
-                    'bg-gradient-to-r from-[#F4A900] to-[#D99500] text-white border-[#D99500] hover:shadow-[0_6px_16px_-4px_rgba(244,169,0,0.55)]';
+                    'bg-gradient-to-r from-[#32136F] to-[#4B2A92] text-white border-[#32136F] hover:shadow-[0_6px_16px_-4px_rgba(50,19,111,0.45)]';
                   if (isAdded) {
-                    btnStyle = 'bg-[#0A0A0A] text-[#F4A900] border-[#0A0A0A] shadow-sm';
+                    btnStyle = 'bg-[#211A31] text-[#EEEAFF] border-[#211A31] shadow-sm';
                   } else if (addon.ctaVariant === 'usage') {
                     btnStyle =
-                      'bg-[#FDF4DC] text-[#0A0A0A] border-[#F2C879] hover:border-[#F4A900] hover:bg-[#FAEBC4]';
+                      'bg-[#EEEAFF] text-[#32136F] border-[#DDD6F8] hover:border-[#4B2A92] hover:bg-[#E4DCFF]';
                   } else if (addon.ctaVariant === 'outline') {
                     btnStyle =
-                      'bg-white text-[#D99500] border-[#D99500] hover:bg-[#FDF4DC]';
+                      'bg-white text-[#32136F] border-[#4B2A92] hover:bg-[#EEEAFF]';
                   }
 
                   return (
                     <div
                       key={addon.name}
                       className={`group px-5 sm:px-6 py-3.5 grid grid-cols-1 lg:grid-cols-12 gap-3 lg:gap-4 items-start lg:items-center transition-colors duration-200 ${
-                        isAdded ? 'bg-[#FEF9EC]' : 'hover:bg-[#FAF8F2]'
+                        isAdded ? 'bg-[#F6F3FF]' : 'hover:bg-[#FFFDFB]'
                       }`}
                     >
                       {/* Module Icon + Name */}
@@ -598,20 +598,20 @@ export default function CommercePricingFaq() {
                         <span
                           className={`w-9 h-9 rounded-lg border flex items-center justify-center shrink-0 transition-transform duration-200 group-hover:scale-105 ${
                             isAdded
-                              ? 'bg-[#F4A900] border-[#D99500] text-[#0A0A0A]'
-                              : 'bg-[#FDF4DC] border-[#F2C879]/80 text-[#D99500]'
+                              ? 'bg-[#32136F] border-[#32136F] text-white'
+                              : 'bg-[#EEEAFF] border-[#DDD6F8] text-[#4B2A92]'
                           }`}
                         >
                           <RowIcon className="w-4 h-4" strokeWidth={2} />
                         </span>
-                        <p className="font-body text-xs sm:text-[13px] font-bold text-[#0A0A0A]">
+                        <p className="font-body text-xs sm:text-[13px] font-bold text-[#211A31]">
                           {addon.name}
                         </p>
                       </div>
 
                       {/* What it adds */}
                       <div className="lg:col-span-4">
-                        <p className="font-body text-xs text-[#4B4B48] leading-snug">
+                        <p className="font-body text-xs text-[#746D7E] leading-snug">
                           {addon.description}
                         </p>
                       </div>
@@ -619,13 +619,13 @@ export default function CommercePricingFaq() {
                       {/* Price */}
                       <div className="lg:col-span-2 font-body text-xs sm:text-[13px]">
                         {isComingSoon ? (
-                          <span className="text-[#4B4B48] font-medium">{addon.priceAmount}</span>
+                          <span className="text-[#746D7E] font-medium">{addon.priceAmount}</span>
                         ) : (
                           <span>
-                            <strong className="font-bold text-[#0A0A0A] tabular-nums">
+                            <strong className="font-bold text-[#211A31] tabular-nums">
                               {addon.priceAmount}
                             </strong>{' '}
-                            <span className="text-[#4B4B48] text-[11.5px]">{addon.priceUnit}</span>
+                            <span className="text-[#746D7E] text-[11.5px]">{addon.priceUnit}</span>
                           </span>
                         )}
                       </div>
@@ -649,32 +649,32 @@ export default function CommercePricingFaq() {
 
             {/* 2 Setup Info Cards */}
             <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-              <div className="group rounded-2xl bg-[#FDF6E7] border border-[#F2C879]/75 px-5 py-4 flex items-center gap-4 transition-all duration-200 hover:border-[#F4A900] hover:shadow-md">
-                <span className="w-11 h-11 rounded-xl bg-white/85 border border-[#F2C879]/60 text-[#D99500] flex items-center justify-center shrink-0 transition-transform duration-300 group-hover:rotate-45">
+              <div className="group rounded-2xl bg-white border border-[#EEEAFF] px-5 py-4 flex items-center gap-4 transition-all duration-200 hover:border-[#4B2A92] hover:shadow-md">
+                <span className="w-11 h-11 rounded-xl bg-[#EEEAFF] border border-[#DDD6F8] text-[#4B2A92] flex items-center justify-center shrink-0 transition-transform duration-300 group-hover:rotate-45">
                   <Settings className="w-5 h-5" strokeWidth={1.9} />
                 </span>
-                <span className="w-px h-10 bg-[#E6D9B8] shrink-0" aria-hidden="true" />
+                <span className="w-px h-10 bg-[#EEEAFF] shrink-0" aria-hidden="true" />
                 <div>
-                  <p className="font-body text-xs sm:text-[13px] font-bold text-[#0A0A0A]">
+                  <p className="font-body text-xs sm:text-[13px] font-bold text-[#211A31]">
                     One-time setup &amp; onboarding
                   </p>
-                  <p className="font-body text-[11px] sm:text-[11.5px] text-[#4B4B48] leading-snug mt-0.5">
+                  <p className="font-body text-[11px] sm:text-[11.5px] text-[#746D7E] leading-snug mt-0.5">
                     ₹1,000 one-time setup includes workspace setup, guided configuration and basic
                     rollout support.
                   </p>
                 </div>
               </div>
 
-              <div className="group rounded-2xl bg-[#FDF6E7] border border-[#F2C879]/75 px-5 py-4 flex items-center gap-4 transition-all duration-200 hover:border-[#F4A900] hover:shadow-md">
-                <span className="w-11 h-11 rounded-xl bg-white/85 border border-[#F2C879]/60 text-[#D99500] flex items-center justify-center shrink-0 transition-transform duration-300 group-hover:scale-110">
+              <div className="group rounded-2xl bg-white border border-[#EEEAFF] px-5 py-4 flex items-center gap-4 transition-all duration-200 hover:border-[#4B2A92] hover:shadow-md">
+                <span className="w-11 h-11 rounded-xl bg-[#EEEAFF] border border-[#DDD6F8] text-[#4B2A92] flex items-center justify-center shrink-0 transition-transform duration-300 group-hover:scale-110">
                   <Code2 className="w-5 h-5" strokeWidth={1.9} />
                 </span>
-                <span className="w-px h-10 bg-[#E6D9B8] shrink-0" aria-hidden="true" />
+                <span className="w-px h-10 bg-[#EEEAFF] shrink-0" aria-hidden="true" />
                 <div>
-                  <p className="font-body text-xs sm:text-[13px] font-bold text-[#0A0A0A]">
+                  <p className="font-body text-xs sm:text-[13px] font-bold text-[#211A31]">
                     Custom integration setup
                   </p>
-                  <p className="font-body text-[11px] sm:text-[11.5px] text-[#4B4B48] leading-snug mt-0.5">
+                  <p className="font-body text-[11px] sm:text-[11.5px] text-[#746D7E] leading-snug mt-0.5">
                     Connect your existing platforms (POS, inventory, ERP, etc.) with VEERHA.
                     Integration scope, effort and timelines will be shared after requirement review.
                   </p>
@@ -684,8 +684,8 @@ export default function CommercePricingFaq() {
 
             {/* Bottom Billing Disclaimer Note */}
             <div className="flex items-start gap-2.5 px-1">
-              <Info className="w-4 h-4 text-[#D99500] shrink-0 mt-0.5" strokeWidth={2} />
-              <p className="font-body text-[11px] sm:text-xs text-[#4B4B48] leading-relaxed">
+              <Info className="w-4 h-4 text-[#4B2A92] shrink-0 mt-0.5" strokeWidth={2} />
+              <p className="font-body text-[11px] sm:text-xs text-[#746D7E] leading-relaxed">
                 WhatsApp message charges are billed as per Meta&apos;s pricing. Additional fees may
                 apply for third-party platforms (e.g., Shiprocket). Final pricing, access and
                 configurations may vary based on the selected modules and integration scope.
@@ -698,59 +698,59 @@ export default function CommercePricingFaq() {
             {/* Centered Header */}
             <div className="flex flex-col items-center text-center gap-2.5">
               <div className="inline-flex items-center gap-3">
-                <span className="w-8 sm:w-12 h-px bg-[#D99500]/75" aria-hidden="true" />
-                <span className="font-body text-[10.5px] sm:text-[11px] font-bold tracking-[0.14em] uppercase text-[#0A0A0A]">
+                <span className="w-8 sm:w-12 h-px bg-[#4B2A92]/60" aria-hidden="true" />
+                <span className="font-body text-[10.5px] sm:text-[11px] font-bold tracking-[0.14em] uppercase text-[#211A31]">
                   FEATURE BREAKDOWN
                 </span>
-                <span className="w-8 sm:w-12 h-px bg-[#D99500]/75" aria-hidden="true" />
+                <span className="w-8 sm:w-12 h-px bg-[#4B2A92]/60" aria-hidden="true" />
               </div>
 
-              <h3 className="font-serif text-3xl sm:text-[42px] font-bold tracking-tight leading-[1.12] text-[#0A0A0A]">
-                Compare every <span className="text-[#D99500]">capability.</span>
+              <h3 className="font-serif text-3xl sm:text-[42px] font-bold tracking-tight leading-[1.12] text-[#211A31]">
+                Compare every <span className="text-[#32136F]">capability.</span>
               </h3>
 
-              <p className="font-body text-xs sm:text-[13.5px] text-[#4B4B48]">
+              <p className="font-body text-xs sm:text-[13.5px] text-[#746D7E]">
                 Everything in each commerce plan, side by side. Add-ons are priced separately above.
               </p>
             </div>
 
             {/* Matrix Card */}
             <div className="relative pt-4">
-              <div className="rounded-2xl bg-white border border-[#E6E2D8] shadow-[0_14px_34px_-14px_rgba(10,10,10,0.08)] overflow-x-auto lg:overflow-visible">
+              <div className="rounded-2xl bg-white border border-[#EEEAFF] shadow-[0_14px_34px_-14px_rgba(33,26,49,0.08)] overflow-x-auto lg:overflow-visible">
                 <table className="w-full min-w-[740px] text-left border-collapse">
                   <thead>
-                    <tr className="border-b border-[#E6E2D8]">
-                      <th className="w-[40%] py-5 px-6 font-body text-sm sm:text-base font-bold text-[#0A0A0A] align-middle">
+                    <tr className="border-b border-[#EEEAFF]">
+                      <th className="w-[40%] py-5 px-6 font-body text-sm sm:text-base font-bold text-[#211A31] align-middle">
                         Capability
                       </th>
                       <th className="w-[20%] py-4 px-4 align-middle">
                         <div className="flex items-center justify-center gap-2.5">
-                          <span className="w-8 h-8 rounded-lg bg-[#FDF4DC] border border-[#F2C879]/80 text-[#D99500] flex items-center justify-center shrink-0">
+                          <span className="w-8 h-8 rounded-lg bg-[#EEEAFF] border border-[#DDD6F8] text-[#4B2A92] flex items-center justify-center shrink-0">
                             <Store className="w-4 h-4" />
                           </span>
                           <div className="text-left">
-                            <p className="font-body text-sm font-bold text-[#0A0A0A] leading-tight">
+                            <p className="font-body text-sm font-bold text-[#211A31] leading-tight">
                               Starter
                             </p>
-                            <p className="font-body text-[10.5px] font-normal text-[#4B4B48]">
+                            <p className="font-body text-[10.5px] font-normal text-[#746D7E]">
                               For new businesses
                             </p>
                           </div>
                         </div>
                       </th>
-                      <th className="relative w-[20%] pt-6 pb-4 lg:py-4 px-4 align-middle bg-[#FEF6E0]/75 border-x border-t-2 border-[#D99500]/75">
-                        <span className="absolute top-0.5 lg:-top-3 left-1/2 -translate-x-1/2 px-3.5 py-0.5 rounded-full bg-[#D99500] text-white font-body text-[10px] font-bold whitespace-nowrap shadow-sm">
+                      <th className="relative w-[20%] pt-6 pb-4 lg:py-4 px-4 align-middle bg-[#F6F3FF] border-x border-t-2 border-[#32136F]">
+                        <span className="absolute top-0.5 lg:-top-3 left-1/2 -translate-x-1/2 px-3.5 py-0.5 rounded-full bg-[#32136F] text-white font-body text-[10px] font-bold whitespace-nowrap shadow-sm">
                           Most Popular
                         </span>
                         <div className="flex items-center justify-center gap-2.5">
-                          <span className="w-8 h-8 rounded-lg bg-[#FDF4DC] border border-[#F4A900] text-[#D99500] flex items-center justify-center shrink-0 shadow-sm">
+                          <span className="w-8 h-8 rounded-lg bg-[#EEEAFF] border border-[#4B2A92] text-[#32136F] flex items-center justify-center shrink-0 shadow-sm">
                             <TrendingUp className="w-4 h-4" />
                           </span>
                           <div className="text-left">
-                            <p className="font-body text-sm font-bold text-[#0A0A0A] leading-tight">
+                            <p className="font-body text-sm font-bold text-[#211A31] leading-tight">
                               Growth
                             </p>
-                            <p className="font-body text-[10.5px] font-normal text-[#4B4B48]">
+                            <p className="font-body text-[10.5px] font-normal text-[#746D7E]">
                               For growing brands
                             </p>
                           </div>
@@ -758,14 +758,14 @@ export default function CommercePricingFaq() {
                       </th>
                       <th className="w-[20%] py-4 px-4 align-middle">
                         <div className="flex items-center justify-center gap-2.5">
-                          <span className="w-8 h-8 rounded-lg bg-[#FDF4DC] border border-[#F2C879]/80 text-[#D99500] flex items-center justify-center shrink-0">
+                          <span className="w-8 h-8 rounded-lg bg-[#EEEAFF] border border-[#DDD6F8] text-[#4B2A92] flex items-center justify-center shrink-0">
                             <Layers className="w-4 h-4" />
                           </span>
                           <div className="text-left">
-                            <p className="font-body text-sm font-bold text-[#0A0A0A] leading-tight">
+                            <p className="font-body text-sm font-bold text-[#211A31] leading-tight">
                               Business
                             </p>
-                            <p className="font-body text-[10.5px] font-normal text-[#4B4B48]">
+                            <p className="font-body text-[10.5px] font-normal text-[#746D7E]">
                               For high-volume brands
                             </p>
                           </div>
@@ -780,11 +780,11 @@ export default function CommercePricingFaq() {
                       return [
                         <tr
                           key={`group-${group.id}`}
-                          className="bg-[#FDF2D6]/90 border-y border-[#EEDBB0]"
+                          className="bg-[#EEEAFF]/85 border-y border-[#DDD6F8]"
                         >
                           <td colSpan={4} className="py-2.5 px-6">
-                            <div className="inline-flex items-center gap-2 font-body text-[10.5px] font-bold tracking-[0.09em] uppercase text-[#0A0A0A]">
-                              <GroupIcon className="w-3.5 h-3.5 text-[#D99500]" />
+                            <div className="inline-flex items-center gap-2 font-body text-[10.5px] font-bold tracking-[0.09em] uppercase text-[#211A31]">
+                              <GroupIcon className="w-3.5 h-3.5 text-[#4B2A92]" />
                               <span>{group.label}</span>
                             </div>
                           </td>
@@ -798,16 +798,16 @@ export default function CommercePricingFaq() {
                           return (
                             <tr
                               key={`${group.id}-${row.label}`}
-                              className="group/row border-b border-[#F0ECE1] last:border-b-0 hover:bg-[#FAF8F2]/80 transition-colors"
+                              className="group/row border-b border-[#EEEAFF] last:border-b-0 hover:bg-[#FFFDFB]/80 transition-colors"
                             >
                               <td className="py-2.5 px-6">
                                 <div className="flex items-center justify-between gap-3">
                                   <div>
-                                    <p className="font-body text-xs font-semibold text-[#0A0A0A]">
+                                    <p className="font-body text-xs font-semibold text-[#211A31]">
                                       {row.label}
                                     </p>
                                     {row.subLabel && (
-                                      <p className="font-body text-[10.5px] text-[#6B6B66]">
+                                      <p className="font-body text-[10.5px] text-[#746D7E]">
                                         {row.subLabel}
                                       </p>
                                     )}
@@ -816,8 +816,8 @@ export default function CommercePricingFaq() {
                                     title={row.info}
                                     className="group/tip relative inline-flex items-center justify-center shrink-0 cursor-help"
                                   >
-                                    <Info className="w-3.5 h-3.5 text-[#A39B8B] group-hover/tip:text-[#D99500] transition-colors" />
-                                    <span className="pointer-events-none hidden group-hover/tip:block absolute right-6 top-1/2 -translate-y-1/2 z-30 w-52 px-2.5 py-1.5 rounded-lg bg-[#0A0A0A] text-[#FAF8F2] font-body text-[10px] leading-snug shadow-lg">
+                                    <Info className="w-3.5 h-3.5 text-[#746D7E] group-hover/tip:text-[#4B2A92] transition-colors" />
+                                    <span className="pointer-events-none hidden group-hover/tip:block absolute right-6 top-1/2 -translate-y-1/2 z-30 w-52 px-2.5 py-1.5 rounded-lg bg-[#211A31] text-[#FFFDFB] font-body text-[10px] leading-snug shadow-lg">
                                       {row.info}
                                     </span>
                                   </span>
@@ -827,7 +827,7 @@ export default function CommercePricingFaq() {
                               {row.colSpanNote ? (
                                 <td
                                   colSpan={3}
-                                  className="py-2.5 px-4 text-center font-body text-xs font-medium text-[#0A0A0A] bg-gradient-to-r from-transparent via-[#FEF6E0]/75 to-transparent"
+                                  className="py-2.5 px-4 text-center font-body text-xs font-medium text-[#211A31] bg-gradient-to-r from-transparent via-[#F6F3FF] to-transparent"
                                 >
                                   {row.colSpanNote}
                                 </td>
@@ -845,7 +845,7 @@ export default function CommercePricingFaq() {
                                     );
                                   } else if (val === false) {
                                     cellContent = (
-                                      <span className="text-[#A39B8B] font-semibold">—</span>
+                                      <span className="text-[#746D7E] font-semibold">—</span>
                                     );
                                   }
 
@@ -854,8 +854,8 @@ export default function CommercePricingFaq() {
                                       key={`${row.label}-${colIdx}`}
                                       className={`py-2.5 px-4 text-center tabular-nums ${
                                         isGrowthCol
-                                          ? 'bg-[#FEF6E0]/75 border-x border-[#D99500]/65 font-bold text-[#0A0A0A]'
-                                          : 'text-[#0A0A0A]'
+                                          ? 'bg-[#F6F3FF] border-x border-[#4B2A92]/35 font-bold text-[#211A31]'
+                                          : 'text-[#211A31]'
                                       } ${row.isPrice ? 'font-bold text-[13px]' : 'font-medium'}`}
                                     >
                                       {cellContent}
@@ -875,8 +875,8 @@ export default function CommercePricingFaq() {
 
             {/* Bottom Disclaimer Note */}
             <div className="flex items-center justify-center gap-2 text-center px-2">
-              <Info className="w-4 h-4 text-[#D99500] shrink-0" strokeWidth={2} />
-              <p className="font-body text-[11px] sm:text-xs text-[#4B4B48]">
+              <Info className="w-4 h-4 text-[#4B2A92] shrink-0" strokeWidth={2} />
+              <p className="font-body text-[11px] sm:text-xs text-[#746D7E]">
                 Prices in INR. GST, Meta WhatsApp message charges, AI calling at ₹4/minute and
                 payment gateway fees are separate. Unlimited products does not mean unlimited
                 messages, AI usage or integrations.
@@ -887,23 +887,23 @@ export default function CommercePricingFaq() {
       </section>
 
       {/* 1. Why VEERHA for E-commerce — 6 Capability Cards */}
-      <section className="relative w-full overflow-hidden bg-gradient-to-b from-[#FFFFFF] via-[#FDFBF7] to-[#FAF6EC] border-t border-[#E6E2D8] py-16 sm:py-20">
+      <section className="relative w-full overflow-hidden bg-gradient-to-b from-[#FFFFFF] via-[#FFFDFB] to-[#F6F3FF] border-t border-[#EEEAFF] py-16 sm:py-20">
         <div className="max-w-6xl mx-auto px-6 flex flex-col gap-10">
           <div className="text-center flex flex-col items-center gap-3">
             <div className="inline-flex items-center gap-3">
-              <span className="w-8 sm:w-12 h-px bg-[#D99500]/75" aria-hidden="true" />
-              <span className="font-body text-[10.5px] sm:text-[11px] font-bold tracking-[0.14em] uppercase text-[#0A0A0A]">
+              <span className="w-8 sm:w-12 h-px bg-[#4B2A92]/60" aria-hidden="true" />
+              <span className="font-body text-[10.5px] sm:text-[11px] font-bold tracking-[0.14em] uppercase text-[#211A31]">
                 WHY VEERHA FOR E-COMMERCE?
               </span>
-              <span className="w-8 sm:w-12 h-px bg-[#D99500]/75" aria-hidden="true" />
+              <span className="w-8 sm:w-12 h-px bg-[#4B2A92]/60" aria-hidden="true" />
             </div>
 
-            <h2 className="font-serif text-3xl sm:text-[42px] font-bold tracking-tight leading-[1.12] text-[#0A0A0A]">
+            <h2 className="font-serif text-3xl sm:text-[42px] font-bold tracking-tight leading-[1.12] text-[#211A31]">
               Your store deserves{' '}
-              <span className="text-[#D99500]">more than a chatbot.</span>
+              <span className="text-[#32136F]">more than a chatbot.</span>
             </h2>
 
-            <p className="font-body text-xs sm:text-sm text-[#4B4B48] max-w-xl leading-relaxed">
+            <p className="font-body text-xs sm:text-sm text-[#746D7E] max-w-xl leading-relaxed">
               Use AI to connect product conversations, customer context and follow-up — without
               losing the human support shoppers need when things get complicated.
             </p>
@@ -913,22 +913,22 @@ export default function CommercePricingFaq() {
             {WHY_COMMERCE_CARDS.map(({ tag, title, description, Icon }) => (
               <article
                 key={tag}
-                className="group rounded-2xl bg-white border border-[#E6E2D8] p-6 flex flex-col gap-3 shadow-[0_12px_28px_-14px_rgba(10,10,10,0.08)] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#F4A900] hover:shadow-[0_22px_44px_-14px_rgba(244,169,0,0.24)]"
+                className="group rounded-2xl bg-white border border-[#EEEAFF] p-6 flex flex-col gap-3 shadow-[0_12px_28px_-14px_rgba(33,26,49,0.08)] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#4B2A92] hover:shadow-[0_22px_44px_-14px_rgba(50,19,111,0.18)]"
               >
                 <div className="flex items-center gap-3">
-                  <span className="w-10 h-10 rounded-xl bg-[#FDF4DC] border border-[#F2C879]/80 text-[#D99500] flex items-center justify-center shrink-0 transition-all duration-300 group-hover:scale-110 group-hover:rotate-3 group-hover:bg-[#F4A900] group-hover:text-[#0A0A0A] group-hover:border-[#F4A900]">
+                  <span className="w-10 h-10 rounded-xl bg-[#EEEAFF] border border-[#DDD6F8] text-[#4B2A92] flex items-center justify-center shrink-0 transition-all duration-300 group-hover:scale-110 group-hover:rotate-3 group-hover:bg-[#32136F] group-hover:text-white group-hover:border-[#32136F]">
                     <Icon className="w-4 h-4" strokeWidth={2} />
                   </span>
-                  <span className="font-body text-[10.5px] font-bold tracking-[0.11em] uppercase text-[#D99500]">
+                  <span className="font-body text-[10.5px] font-bold tracking-[0.11em] uppercase text-[#4B2A92]">
                     {tag}
                   </span>
                 </div>
 
-                <h3 className="font-body text-[15px] sm:text-base font-bold text-[#0A0A0A] leading-snug mt-0.5">
+                <h3 className="font-body text-[15px] sm:text-base font-bold text-[#211A31] leading-snug mt-0.5">
                   {title}
                 </h3>
 
-                <p className="font-body text-xs leading-relaxed text-[#4B4B48]">{description}</p>
+                <p className="font-body text-xs leading-relaxed text-[#746D7E]">{description}</p>
               </article>
             ))}
           </div>
@@ -936,19 +936,19 @@ export default function CommercePricingFaq() {
       </section>
 
       {/* 2. Frequently Asked Questions — 6 2-Column Cards */}
-      <section className="relative w-full overflow-hidden bg-gradient-to-b from-[#FAF5E7] via-[#FDFBF7] to-[#FAF8F2] border-t border-[#E6E2D8] py-16 sm:py-20">
+      <section className="relative w-full overflow-hidden bg-gradient-to-b from-[#F6F3FF] via-[#FFFDFB] to-[#FFFDFB] border-t border-[#EEEAFF] py-16 sm:py-20">
         <div className="max-w-6xl mx-auto px-6 flex flex-col gap-10">
           <div className="text-center flex flex-col items-center gap-3">
             <div className="inline-flex items-center gap-3">
-              <span className="w-8 sm:w-12 h-px bg-[#D99500]/75" aria-hidden="true" />
-              <span className="font-body text-[10.5px] sm:text-[11px] font-bold tracking-[0.14em] uppercase text-[#0A0A0A]">
+              <span className="w-8 sm:w-12 h-px bg-[#4B2A92]/60" aria-hidden="true" />
+              <span className="font-body text-[10.5px] sm:text-[11px] font-bold tracking-[0.14em] uppercase text-[#211A31]">
                 FREQUENTLY ASKED QUESTIONS
               </span>
-              <span className="w-8 sm:w-12 h-px bg-[#D99500]/75" aria-hidden="true" />
+              <span className="w-8 sm:w-12 h-px bg-[#4B2A92]/60" aria-hidden="true" />
             </div>
 
-            <h2 className="font-serif text-3xl sm:text-[42px] font-bold tracking-tight leading-[1.12] text-[#0A0A0A]">
-              Good to know <span className="text-[#D99500]">before you start.</span>
+            <h2 className="font-serif text-3xl sm:text-[42px] font-bold tracking-tight leading-[1.12] text-[#211A31]">
+              Good to know <span className="text-[#32136F]">before you start.</span>
             </h2>
           </div>
 
@@ -956,16 +956,16 @@ export default function CommercePricingFaq() {
             {COMMERCE_FAQ_CARDS.map((faq) => (
               <article
                 key={faq.question}
-                className="group rounded-2xl bg-white border border-[#E6E2D8] p-5 sm:p-6 flex items-start gap-4 shadow-[0_10px_26px_-14px_rgba(10,10,10,0.07)] transition-all duration-300 hover:-translate-y-1 hover:border-[#F4A900] hover:shadow-[0_18px_36px_-14px_rgba(244,169,0,0.22)]"
+                className="group rounded-2xl bg-white border border-[#EEEAFF] p-5 sm:p-6 flex items-start gap-4 shadow-[0_10px_26px_-14px_rgba(33,26,49,0.07)] transition-all duration-300 hover:-translate-y-1 hover:border-[#4B2A92] hover:shadow-[0_18px_36px_-14px_rgba(50,19,111,0.16)]"
               >
-                <span className="w-9 h-9 rounded-xl bg-[#FDF4DC] border border-[#F2C879]/80 text-[#D99500] font-body text-sm font-bold flex items-center justify-center shrink-0 transition-all duration-300 group-hover:bg-[#F4A900] group-hover:text-[#0A0A0A] group-hover:scale-105">
+                <span className="w-9 h-9 rounded-xl bg-[#EEEAFF] border border-[#DDD6F8] text-[#4B2A92] font-body text-sm font-bold flex items-center justify-center shrink-0 transition-all duration-300 group-hover:bg-[#32136F] group-hover:text-white group-hover:scale-105">
                   ?
                 </span>
                 <div>
-                  <h3 className="font-body text-[13px] sm:text-[13.5px] font-bold text-[#0A0A0A] leading-snug">
+                  <h3 className="font-body text-[13px] sm:text-[13.5px] font-bold text-[#211A31] leading-snug">
                     {faq.question}
                   </h3>
-                  <p className="mt-1.5 font-body text-xs leading-relaxed text-[#4B4B48]">
+                  <p className="mt-1.5 font-body text-xs leading-relaxed text-[#746D7E]">
                     {faq.answer}
                   </p>
                 </div>
@@ -976,8 +976,8 @@ export default function CommercePricingFaq() {
       </section>
 
       {/* 3. Turn Customer Interest Into Action — Bottom CTA Banner */}
-      <section className="relative w-full overflow-hidden bg-gradient-to-b from-[#FFFFFF] via-[#FAF8F2] to-[#FAF2DE] border-t border-[#E6E2D8] py-16 sm:py-20">
-        {/* Soft Warm Amber Corner Waves */}
+      <section className="relative w-full overflow-hidden bg-gradient-to-b from-[#FFFFFF] via-[#FFFDFB] to-[#F6F3FF] border-t border-[#EEEAFF] py-16 sm:py-20">
+        {/* Soft Lavender & Deep Purple Corner Waves */}
         <svg
           viewBox="0 0 1440 320"
           preserveAspectRatio="none"
@@ -985,25 +985,25 @@ export default function CommercePricingFaq() {
           fill="none"
           aria-hidden="true"
         >
-          <path d="M-40 60 C 120 120, 200 220, 320 330 L -40 330 Z" fill="#F2C879" fillOpacity="0.3" />
-          <path d="M1480 40 C 1300 90, 1220 200, 1120 330 L 1480 330 Z" fill="#F4A900" fillOpacity="0.22" />
+          <path d="M-40 60 C 120 120, 200 220, 320 330 L -40 330 Z" fill="#EEEAFF" fillOpacity="0.85" />
+          <path d="M1480 40 C 1300 90, 1220 200, 1120 330 L 1480 330 Z" fill="#4B2A92" fillOpacity="0.16" />
         </svg>
 
         <div className="relative z-10 max-w-4xl mx-auto px-6 text-center flex flex-col items-center gap-4">
           <div className="inline-flex items-center gap-3">
-            <span className="w-8 sm:w-12 h-px bg-[#D99500]/75" aria-hidden="true" />
-            <span className="font-body text-[10.5px] sm:text-[11px] font-bold tracking-[0.14em] uppercase text-[#0A0A0A]">
+            <span className="w-8 sm:w-12 h-px bg-[#4B2A92]/60" aria-hidden="true" />
+            <span className="font-body text-[10.5px] sm:text-[11px] font-bold tracking-[0.14em] uppercase text-[#211A31]">
               TURN CUSTOMER INTEREST INTO ACTION
             </span>
-            <span className="w-8 sm:w-12 h-px bg-[#D99500]/75" aria-hidden="true" />
+            <span className="w-8 sm:w-12 h-px bg-[#4B2A92]/60" aria-hidden="true" />
           </div>
 
-          <h2 className="font-serif text-3xl sm:text-[44px] font-bold tracking-tight leading-[1.12] text-[#0A0A0A]">
+          <h2 className="font-serif text-3xl sm:text-[44px] font-bold tracking-tight leading-[1.12] text-[#211A31]">
             Make every product{' '}
-            <span className="text-[#D99500]">conversation count.</span>
+            <span className="text-[#32136F]">conversation count.</span>
           </h2>
 
-          <p className="font-body text-xs sm:text-sm text-[#4B4B48] max-w-xl leading-relaxed">
+          <p className="font-body text-xs sm:text-sm text-[#746D7E] max-w-xl leading-relaxed">
             Be where your customers are already talking — on the store, in chat or over email.
             Set up VEERHA to drive higher conversions, smoother orders and a more connected
             experience.
@@ -1011,7 +1011,7 @@ export default function CommercePricingFaq() {
 
           <a
             href="/#contact"
-            className="group hover-pill mt-2 inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-gradient-to-r from-[#F4A900] to-[#D99500] hover:from-[#E8B94F] hover:to-[#F4A900] text-[#0A0A0A] font-body text-xs sm:text-[13px] font-bold shadow-[0_14px_28px_-8px_rgba(244,169,0,0.55)]"
+            className="group hover-pill mt-2 inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-gradient-to-r from-[#32136F] to-[#4B2A92] hover:from-[#4B2A92] hover:to-[#32136F] text-white font-body text-xs sm:text-[13px] font-bold shadow-[0_14px_28px_-8px_rgba(50,19,111,0.48)]"
           >
             <span>Book an e-commerce demo</span>
             <ArrowRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-1" />

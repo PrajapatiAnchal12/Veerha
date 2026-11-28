@@ -11,7 +11,7 @@ const TICKER_VERTICES = [
 
 export default function TickerStrip() {
   return (
-    <div className="w-full bg-[#111111] text-[#FAF8F2] border-y border-[#2A2A2A] py-2.5 overflow-hidden">
+    <div className="w-full bg-[#211A31] text-[#FFFDFB] border-y border-[#382D54] py-2.5 overflow-hidden">
       <div className="animate-ticker-ltr items-center">
         {[0, 1].map((dup) => (
           <div key={dup} className="flex items-center shrink-0">
@@ -20,14 +20,14 @@ export default function TickerStrip() {
                 <div
                   className={`relative mx-3 inline-flex items-center gap-2 px-4 py-1.5 rounded-full font-body text-xs font-medium tracking-wide transition-all duration-200 cursor-default ${
                     pill
-                      ? 'bg-[#1C1C1C] text-[#FAF8F2] border border-[#E8B94F]/55 shadow-sm'
-                      : 'text-[#E2DFD7] hover:bg-[#1C1C1C] hover:text-[#FAF8F2]'
+                      ? 'bg-[#2B2242] text-[#FFFDFB] border border-[#4B2A92] shadow-sm'
+                      : 'text-[#EEEAFF] hover:bg-[#2B2242] hover:text-[#FFFDFB]'
                   }`}
                 >
-                  <Icon className="w-4 h-4 text-[#E8B94F] shrink-0" />
+                  <Icon className="w-4 h-4 text-[#EEEAFF] shrink-0" />
                   <span>{label}</span>
                   {badge && (
-                    <span className="ml-0.5 -mt-3 inline-flex items-center justify-center min-w-[18px] h-[18px] px-1 rounded-full bg-[#F4A900] text-[#0A0A0A] text-[10px] font-bold leading-none shadow-sm">
+                    <span className="ml-0.5 -mt-3 inline-flex items-center justify-center min-w-[18px] h-[18px] px-1 rounded-full bg-[#4B2A92] text-white text-[10px] font-bold leading-none shadow-sm">
                       {badge}
                     </span>
                   )}

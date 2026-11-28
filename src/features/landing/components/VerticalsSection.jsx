@@ -107,7 +107,7 @@ const ROW_ONE_VERTICALS = [
     desc: 'Adapt roles, integrations and automations to fit complex processes across teams or locations.',
     Icon: Layers,
     image: verticalEnterprise,
-    imageAlt: 'Glowing amber-gold AI cubes 3D render',
+    imageAlt: 'Glowing deep purple AI cubes 3D render',
     href: '#contact',
     features: [
       { label: 'Custom integrations', Icon: Plug },
@@ -185,79 +185,130 @@ function BackgroundOrbitalGlobe() {
       className="pointer-events-none hidden md:block absolute -top-3 left-0 lg:left-4 w-[160px] lg:w-[200px] h-[160px] lg:h-[200px] opacity-65 animate-ai-globe-spin z-0"
       aria-hidden="true"
     >
-      <div className="absolute inset-4 rounded-full bg-[radial-gradient(circle,rgba(232,185,79,0.34)_0%,rgba(254,240,138,0.14)_52%,transparent_75%)] blur-xl" />
+      <div className="absolute inset-4 rounded-full bg-[radial-gradient(circle,rgba(75,42,146,0.22)_0%,rgba(238,234,255,0.3)_52%,transparent_75%)] blur-xl" />
       <svg viewBox="0 0 260 260" className="w-full h-full" fill="none">
         <defs>
           <radialGradient id="orbSphere" cx="40%" cy="35%" r="60%">
             <stop offset="0%" stopColor="#FFFFFF" stopOpacity="0.95" />
-            <stop offset="55%" stopColor="#F2C879" stopOpacity="0.75" />
-            <stop offset="100%" stopColor="#F4A900" stopOpacity="0.45" />
+            <stop offset="55%" stopColor="#EEEAFF" stopOpacity="0.85" />
+            <stop offset="100%" stopColor="#4B2A92" stopOpacity="0.45" />
           </radialGradient>
         </defs>
-        <circle cx="130" cy="124" r="72" fill="url(#orbSphere)" stroke="#D99500" strokeOpacity="0.55" strokeWidth="1.4" />
-        <ellipse cx="130" cy="124" rx="46" ry="72" stroke="#D99500" strokeOpacity="0.4" strokeWidth="1" strokeDasharray="3 3" />
-        <ellipse cx="130" cy="124" rx="72" ry="26" stroke="#D99500" strokeOpacity="0.4" strokeWidth="1" strokeDasharray="3 3" />
-        <ellipse cx="130" cy="124" rx="22" ry="72" stroke="#D99500" strokeOpacity="0.3" strokeWidth="0.9" />
+        <circle cx="130" cy="124" r="72" fill="url(#orbSphere)" stroke="#4B2A92" strokeOpacity="0.5" strokeWidth="1.4" />
+        <ellipse cx="130" cy="124" rx="46" ry="72" stroke="#4B2A92" strokeOpacity="0.35" strokeWidth="1" strokeDasharray="3 3" />
+        <ellipse cx="130" cy="124" rx="72" ry="26" stroke="#4B2A92" strokeOpacity="0.35" strokeWidth="1" strokeDasharray="3 3" />
+        <ellipse cx="130" cy="124" rx="22" ry="72" stroke="#4B2A92" strokeOpacity="0.28" strokeWidth="0.9" />
         <ellipse
           cx="130"
           cy="128"
           rx="112"
           ry="25"
           transform="rotate(-14 130 128)"
-          stroke="#0A0A0A"
-          strokeOpacity="0.45"
+          stroke="#211A31"
+          strokeOpacity="0.4"
           strokeWidth="1.8"
         />
-        <circle cx="94" cy="94" r="2.6" fill="#0A0A0A" />
-        <circle cx="154" cy="108" r="2.6" fill="#0A0A0A" />
-        <circle cx="116" cy="146" r="2.4" fill="#D99500" />
-        <circle cx="164" cy="142" r="2" fill="#D99500" />
+        <circle cx="94" cy="94" r="2.6" fill="#211A31" />
+        <circle cx="154" cy="108" r="2.6" fill="#211A31" />
+        <circle cx="116" cy="146" r="2.4" fill="#32136F" />
+        <circle cx="164" cy="142" r="2" fill="#4B2A92" />
       </svg>
     </div>
   );
 }
 
-/** Top-right tilted glowing AI microchip with orbital ring */
-function BackgroundOrbitalAIChip() {
+/** Top-right frosted lavender VEERHA Connected Industry Packs hub with orbital ring */
+function BackgroundOrbitalPlatformHub() {
   return (
     <div
-      className="pointer-events-none hidden md:block absolute -top-3 right-0 lg:right-4 w-[160px] lg:w-[200px] h-[160px] lg:h-[200px] opacity-75 animate-ai-head-drift z-0"
+      className="pointer-events-none hidden md:block absolute -top-3 right-0 lg:right-4 w-[165px] lg:w-[205px] h-[165px] lg:h-[205px] opacity-80 animate-ai-head-drift z-0"
       aria-hidden="true"
     >
-      <div className="absolute inset-4 rounded-full bg-[radial-gradient(circle,rgba(232,185,79,0.34)_0%,rgba(254,240,138,0.16)_54%,transparent_76%)] blur-xl" />
-      <svg viewBox="0 0 260 260" className="w-full h-full drop-shadow-[0_12px_24px_rgba(10,10,10,0.16)]" fill="none">
+      <div className="absolute inset-4 rounded-full bg-[radial-gradient(circle,rgba(75,42,146,0.2)_0%,rgba(238,234,255,0.34)_54%,transparent_76%)] blur-xl" />
+      <svg viewBox="0 0 260 260" className="w-full h-full drop-shadow-[0_12px_24px_rgba(33,26,49,0.12)]" fill="none">
+        <defs>
+          <radialGradient id="hubPlateGrad" cx="38%" cy="30%" r="68%">
+            <stop offset="0%" stopColor="#FFFFFF" stopOpacity="0.96" />
+            <stop offset="55%" stopColor="#EEEAFF" stopOpacity="0.92" />
+            <stop offset="100%" stopColor="#8B6CD9" stopOpacity="0.55" />
+          </radialGradient>
+          <linearGradient id="hubCoreGrad" x1="82" y1="74" x2="174" y2="170" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stopColor="#4B2A92" />
+            <stop offset="100%" stopColor="#32136F" />
+          </linearGradient>
+        </defs>
+
+        {/* Orbital ellipses matching left globe */}
         <ellipse
           cx="130"
-          cy="126"
-          rx="104"
+          cy="128"
+          rx="106"
           ry="28"
-          transform="rotate(-12 130 126)"
-          stroke="#D99500"
-          strokeOpacity="0.55"
-          strokeWidth="1.8"
+          transform="rotate(-12 130 128)"
+          stroke="#4B2A92"
+          strokeOpacity="0.45"
+          strokeWidth="1.6"
         />
-        <g transform="rotate(-12 130 122)">
-          <g stroke="#0A0A0A" strokeOpacity="0.75" strokeWidth="3.2" strokeLinecap="round">
-            <path d="M106 72V58 M122 72V58 M138 72V58 M154 72V58" />
-            <path d="M106 172V186 M122 172V186 M138 172V186 M154 172V186" />
-            <path d="M82 98H68 M82 114H68 M82 130H68 M82 146H68" />
-            <path d="M178 98H192 M178 114H192 M178 130H192 M178 146H192" />
-          </g>
-          <rect x="82" y="74" width="90" height="90" rx="18" fill="#0A0A0A" stroke="#F4A900" strokeWidth="2.4" />
-          <rect x="90" y="82" width="74" height="74" rx="13" stroke="#F4A900" strokeOpacity="0.4" strokeWidth="1.2" />
-          <text
-            x="127"
-            y="133"
-            textAnchor="middle"
-            fill="#F4A900"
-            fontSize="36"
-            fontWeight="700"
-            fontFamily="Poppins, sans-serif"
-          >
-            AI
-          </text>
+        <ellipse
+          cx="130"
+          cy="128"
+          rx="84"
+          ry="22"
+          transform="rotate(24 130 128)"
+          stroke="#8B6CD9"
+          strokeOpacity="0.35"
+          strokeWidth="1.2"
+          strokeDasharray="4 4"
+        />
+
+        {/* Stacked isometric VEERHA Core platform layers */}
+        <path
+          d="M130 182L70 149L130 116L190 149L130 182Z"
+          fill="#DDD6F8"
+          stroke="#4B2A92"
+          strokeOpacity="0.45"
+          strokeWidth="1.4"
+        />
+        <path
+          d="M130 156L70 123L130 90L190 123L130 156Z"
+          fill="url(#hubPlateGrad)"
+          stroke="#4B2A92"
+          strokeOpacity="0.6"
+          strokeWidth="1.5"
+        />
+        <path
+          d="M130 130L70 97L130 64L190 97L130 130Z"
+          fill="url(#hubCoreGrad)"
+          stroke="#EEEAFF"
+          strokeOpacity="0.85"
+          strokeWidth="1.6"
+        />
+
+        {/* Minimal VEERHA V mark on top plate */}
+        <path
+          d="M117 90L130 108L143 90"
+          stroke="#FFFDFB"
+          strokeWidth="3.2"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
+
+        {/* Orbiting Industry Pack Nodes (Commerce · Realty · CRM · Fleet) */}
+        <g className="animate-gif-pulse" style={{ transformOrigin: '52px 116px' }}>
+          <circle cx="52" cy="116" r="11" fill="#FFFFFF" stroke="#4B2A92" strokeWidth="1.5" />
+          <rect x="47" y="112" width="10" height="8" rx="1.8" stroke="#32136F" strokeWidth="1.5" />
         </g>
-        <circle cx="208" cy="96" r="3.5" fill="#F4A900" className="animate-gif-pulse" />
+
+        <g className="animate-gif-float">
+          <circle cx="206" cy="100" r="12" fill="#FFFFFF" stroke="#4B2A92" strokeWidth="1.5" />
+          <path d="M200 101L206 95.5L212 101V106H200V101Z" stroke="#32136F" strokeWidth="1.5" strokeLinejoin="round" />
+        </g>
+
+        <circle cx="192" cy="166" r="10" fill="#EEEAFF" stroke="#4B2A92" strokeWidth="1.4" />
+        <circle cx="192" cy="164" r="2.2" fill="#32136F" />
+        <path d="M187.5 170.5C188.2 168.5 189.9 167.8 192 167.8C194.1 167.8 195.8 168.5 196.5 170.5" stroke="#32136F" strokeWidth="1.5" strokeLinecap="round" />
+
+        <circle cx="72" cy="166" r="3.5" fill="#4B2A92" className="animate-gif-pulse" />
       </svg>
     </div>
   );
@@ -270,7 +321,7 @@ function VerticalCard({ item, index, visible }) {
     <Link
       to={href}
       aria-label={`Explore ${title}`}
-      className="relative z-20 w-7 h-7 rounded-full bg-white border border-[#E6E2D8] shadow-sm text-[#0A0A0A] flex items-center justify-center shrink-0 transition-all duration-200 group-hover:bg-[#F4A900] group-hover:border-[#F4A900] group-hover:translate-x-0.5"
+      className="relative z-20 w-7 h-7 rounded-full bg-white border border-[#EEEAFF] shadow-sm text-[#211A31] flex items-center justify-center shrink-0 transition-all duration-200 group-hover:bg-[#32136F] group-hover:text-white group-hover:border-[#32136F] group-hover:translate-x-0.5"
     >
       <ArrowRight className="w-3.5 h-3.5" />
     </Link>
@@ -278,7 +329,7 @@ function VerticalCard({ item, index, visible }) {
     <a
       href={href}
       aria-label={`Explore ${title}`}
-      className="relative z-20 w-7 h-7 rounded-full bg-white border border-[#E6E2D8] shadow-sm text-[#0A0A0A] flex items-center justify-center shrink-0 transition-all duration-200 group-hover:bg-[#F4A900] group-hover:border-[#F4A900] group-hover:translate-x-0.5"
+      className="relative z-20 w-7 h-7 rounded-full bg-white border border-[#EEEAFF] shadow-sm text-[#211A31] flex items-center justify-center shrink-0 transition-all duration-200 group-hover:bg-[#32136F] group-hover:text-white group-hover:border-[#32136F] group-hover:translate-x-0.5"
     >
       <ArrowRight className="w-3.5 h-3.5" />
     </a>
@@ -291,9 +342,9 @@ function VerticalCard({ item, index, visible }) {
         visible ? 'opacity-100 translate-y-0 scale-100' : 'opacity-0 translate-y-6 scale-[0.97]'
       }`}
     >
-      <article className="group relative h-full overflow-hidden rounded-[22px] bg-white border border-[#E6E2D8] shadow-[0_14px_34px_-10px_rgba(10,10,10,0.08)] flex flex-col transition-all duration-200 hover:-translate-y-1 hover:border-[#E8B94F] hover:shadow-[0_22px_46px_-12px_rgba(244,169,0,0.22)]">
+      <article className="group relative h-full overflow-hidden rounded-[22px] bg-white border border-[#EEEAFF] shadow-[0_14px_34px_-10px_rgba(33,26,49,0.08)] flex flex-col transition-all duration-200 hover:-translate-y-1 hover:border-[#4B2A92] hover:shadow-[0_22px_46px_-12px_rgba(50,19,111,0.20)]">
         {/* Top Visual Banner Area */}
-      <div className="relative h-[108px] w-full overflow-hidden bg-[radial-gradient(ellipse_at_72%_25%,#FDF4DC_0%,#FAF8F2_56%,#FFFFFF_100%)] px-4 pt-3 pb-2.5 flex items-end justify-between">
+      <div className="relative h-[108px] w-full overflow-hidden bg-[radial-gradient(ellipse_at_72%_25%,#EEEAFF_0%,#FFFDFB_56%,#FFFFFF_100%)] px-4 pt-3 pb-2.5 flex items-end justify-between">
         <div className="absolute inset-y-0 right-1 w-[72%] flex items-center justify-end pointer-events-none">
           <img
             src={image}
@@ -311,8 +362,8 @@ function VerticalCard({ item, index, visible }) {
           aria-hidden="true"
         />
 
-        {/* Bottom-Left Electric Yellow Icon Badge */}
-        <span className="relative z-10 w-11 h-11 rounded-[13px] bg-[#F4A900] text-[#0A0A0A] border border-[#0A0A0A]/15 flex items-center justify-center shadow-[0_8px_18px_-4px_rgba(244,169,0,0.45)] animate-gif-float">
+        {/* Bottom-Left Deep Purple Icon Badge */}
+        <span className="relative z-10 w-11 h-11 rounded-[13px] bg-[#32136F] text-white border border-[#4B2A92] flex items-center justify-center shadow-[0_8px_18px_-4px_rgba(50,19,111,0.45)] animate-gif-float">
           <Icon className="w-5 h-5" />
         </span>
 
@@ -323,13 +374,13 @@ function VerticalCard({ item, index, visible }) {
       {/* Card Body */}
       <div className="px-4 pt-2 pb-4 flex-1 flex flex-col justify-between gap-3 bg-white">
         <div>
-          <h3 className="font-display text-[15.5px] xl:text-[16px] font-bold text-[#0A0A0A] leading-tight">
+          <h3 className="font-display text-[15.5px] xl:text-[16px] font-bold text-[#211A31] leading-tight">
             {title}
           </h3>
-          <p className="font-body text-[11px] font-medium text-[#4B4B48] mt-0.5">
+          <p className="font-body text-[11px] font-medium text-[#746D7E] mt-0.5">
             {tag}
           </p>
-          <p className="font-body text-[11.5px] leading-[1.45] text-[#4B4B48] mt-2">
+          <p className="font-body text-[11.5px] leading-[1.45] text-[#746D7E] mt-2">
             {desc}
           </p>
         </div>
@@ -339,11 +390,11 @@ function VerticalCard({ item, index, visible }) {
           {features.map(({ label, Icon: PillIcon }) => (
             <div
               key={label}
-              className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-[10px] bg-[#FAF8F2] border border-[#E6E2D8] text-[10px] font-medium text-[#0A0A0A] leading-tight transition-colors group-hover:border-[#E8B94F] ${
+              className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-[10px] bg-[#F6F3FF] border border-[#EEEAFF] text-[10px] font-medium text-[#211A31] leading-tight transition-colors group-hover:border-[#4B2A92]/60 ${
                 label.length > 26 ? 'col-span-2' : ''
               }`}
             >
-              <PillIcon className="w-3.5 h-3.5 text-[#D99500] shrink-0" />
+              <PillIcon className="w-3.5 h-3.5 text-[#4B2A92] shrink-0" />
               <span>{label}</span>
             </div>
           ))}
@@ -380,25 +431,24 @@ export default function VerticalsSection() {
     <section
       ref={sectionRef}
       id="verticals"
-      className="relative w-full overflow-hidden bg-[#FAF8F2] border-b border-[#E6E2D8] py-8 sm:py-10 lg:py-11"
+      className="relative w-full overflow-hidden bg-[#FFFDFB] border-b border-[#EEEAFF] py-8 sm:py-10 lg:py-11"
     >
-      {/* Subtle golden wave curves */}
+      {/* Subtle lavender wave curves */}
       <svg
         viewBox="0 0 1440 540"
         preserveAspectRatio="none"
-        className="pointer-events-none absolute inset-0 w-full h-full opacity-45"
+        className="pointer-events-none absolute inset-0 w-full h-full opacity-75"
         fill="none"
         aria-hidden="true"
       >
         <path
           d="M920 240 C 1100 130, 1280 210, 1480 95 L 1480 540 L 0 540 L 0 460 C 260 415, 520 515, 860 445 C 1140 390, 1290 295, 1480 330 Z"
-          fill="#FDF4DC"
-          fillOpacity="0.45"
+          fill="#F6F3FF"
         />
         <path
           d="M-40 485 C 280 435, 580 530, 920 465 C 1180 415, 1320 485, 1480 420"
-          stroke="#F4A900"
-          strokeOpacity="0.3"
+          stroke="#4B2A92"
+          strokeOpacity="0.22"
           strokeWidth="1.6"
         />
       </svg>
@@ -406,23 +456,23 @@ export default function VerticalsSection() {
       {/* Main Content Container */}
       <div className="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
         <BackgroundOrbitalGlobe />
-        <BackgroundOrbitalAIChip />
+        <BackgroundOrbitalPlatformHub />
 
         {/* Centered Header */}
         <div className="relative z-10 flex flex-col items-center text-center mb-5 sm:mb-7">
-          <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#FDF4DC] border border-[#F2C879] shadow-sm font-body text-[10.5px] sm:text-[11px] font-bold tracking-[0.12em] uppercase text-[#0A0A0A]">
-            <Layers className="w-3.5 h-3.5 text-[#D99500]" />
+          <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#EEEAFF] border border-[#DDD6F8] shadow-sm font-body text-[10.5px] sm:text-[11px] font-bold tracking-[0.12em] uppercase text-[#32136F]">
+            <Layers className="w-3.5 h-3.5 text-[#4B2A92]" />
             One Core. Specialist Industry Packs.
           </span>
 
-          <h2 className="mt-2.5 font-serif text-3xl sm:text-[40px] lg:text-[44px] font-bold tracking-tight leading-[1.12] text-[#0A0A0A]">
+          <h2 className="mt-2.5 font-serif text-3xl sm:text-[40px] lg:text-[44px] font-bold tracking-tight leading-[1.12] text-[#211A31]">
             Your industry has its own rules.
             <br />
-            <span className="relative inline-block italic font-bold text-[#0A0A0A] pr-1.5">
+            <span className="relative inline-block italic font-bold text-[#32136F] pr-1.5">
               VEERHA
               <svg
                 viewBox="0 0 180 12"
-                className="absolute left-0 -bottom-1 w-full h-2.5 text-[#F4A900]"
+                className="absolute left-0 -bottom-1 w-full h-2.5 text-[#4B2A92]"
                 fill="none"
                 preserveAspectRatio="none"
                 aria-hidden="true"
@@ -436,10 +486,10 @@ export default function VerticalsSection() {
               </svg>
             </span>{' '}
             gets that
-            <span className="inline-block ml-1 text-[#F4A900] text-2xl align-middle animate-pulse" aria-hidden="true">✦</span>
+            <span className="inline-block ml-1 text-[#4B2A92] text-2xl align-middle animate-pulse" aria-hidden="true">✦</span>
           </h2>
 
-          <p className="mt-2.5 font-body text-xs sm:text-[13.5px] leading-relaxed text-[#4B4B48] max-w-2xl px-2">
+          <p className="mt-2.5 font-body text-xs sm:text-[13.5px] leading-relaxed text-[#746D7E] max-w-2xl px-2">
             Use the same AI-powered foundation with workflows and operational tools tailored to your
             business model.
           </p>
